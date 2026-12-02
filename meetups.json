@@ -1116,30 +1116,7 @@
     "city": "Darmstadt",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-darmstadt",
     "twitter": null,
-    "event": {
-      "id": 4098,
-      "start": "2026-12-01T17:30:00.000000Z",
-      "title": "Meetup Darmstadt",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-darmstadt/event/4098",
-      "location": "Restaurant Fohlenhof, Kranichsteiner Str. 90, 64289 Darmstadt",
-      "osm_name": "Fohlenhof",
-      "osm_type": "node",
-      "osm_id": 415284784,
-      "osm_address": "Fohlenhof, 90, Kranichsteiner Straße, Universitätsviertel, Am Ziegelbusch, Darmstadt-Nord, Darmstadt, Hessen, 64289, Deutschland",
-      "description": "Unser ₿itcoin Meetup findet im Fohlenhof ab 18:30 Uhr statt.\nNeulinge und Plebs aus aller Welt sind herzlich willkommen.\nWir freuen uns auf regen Austausch.\nBesucht gerne unseren Telegramkanal: https://t.me/einundzwanzigda",
-      "link": "https://maps.app.goo.gl/7GjdXduKprtTxnJP6",
-      "links": [
-        {
-          "url": "https://maps.app.goo.gl/7GjdXduKprtTxnJP6",
-          "label": "Der Fohlenhof auf googlemaps"
-        }
-      ],
-      "attendees": 2,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "8aecd2c54a448703adc92380a75420abf4c4f9de1761814aaa4fb3d5daf36dde"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1223,28 +1200,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf",
     "twitter": null,
     "event": {
-      "id": 3755,
-      "start": "2026-12-23T18:00:00.000000Z",
-      "title": "",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
-      "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
+      "id": 4142,
+      "start": "2026-12-05T17:30:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/4142",
+      "location": "Café Beethoven, Ackerstr. 106, 40223 Düsseldorf",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Lockeres Meetup - Bitcoin only. Jeder ist willkommen der sich für Technik, Ökonomie oder sonstige Themen rund um Bitcoin interessiert. Neulinge sind ebenfalls willkommen. Voraussetzung: Gute Stimmung und Spass.\n\n\n(Keine Finanzberatung, keine Politik, keine Shitcoins)",
-      "link": "https://t.me/einundzwanzig_duesseldorf",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_duesseldorf",
-          "label": null
-        }
-      ],
+      "description": "Bull Bitcoin in Düsseldorf\n\nTheo Mogenet, Geschäftsführer Europa von Bull Bitcoin ist auf unserem (außerplanmäßigen) Meetup.\n\nNeben seinem Vortrag „Privatsphäre ist kein Verbrechen“ zeigt Theo die BULL Wallet und berichtet, wie die Klage gegen DAC8 steht. Im Anschluss stehen Theo und Marco (einundzwanzig & Bull Bitcoin) noch für ein Q&A bei einem frisch Gezapften zur Verfügung.\n\nWeitere Infos hier:\nhttps://deutschlandtour.bullbitcoin.com/",
+      "link": null,
+      "links": [],
       "attendees": null,
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": ""
+      "nostr_note": "8046ff808988a0025566c246a0406a2bfe516f1e28fbb883304c8d835d6c3f7d"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1293,7 +1265,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1756,7 +1728,30 @@
     "city": "Hennef",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hennef",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4141,
+      "start": "2026-12-08T18:00:00.000000Z",
+      "title": "Dezember Bitcoin MeetUp Hennef",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hennef/event/4141",
+      "location": "53773 Hennef",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Das letzte MeetUp im Jahr 2026.\nWer ist dabei?\nWeitere Infos und MeetUp-Location in unserem Telegram-Kanal.",
+      "link": "https://t.me/einundzwanzig_hennef",
+      "links": [
+        {
+          "url": "https://t.me/einundzwanzig_hennef",
+          "label": null
+        }
+      ],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": "5573865cfa26bf2e9ec4ea7d699ab2229228de84bc50549e25027a667ada7e0a"
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1884,7 +1879,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "24afa64082bd5aee06ce3ccf001751262be3a4814944733c980fe4e14dffc567"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3829,22 +3824,22 @@
     "event": {
       "id": 3631,
       "start": "2026-12-02T18:00:00.000000Z",
-      "title": null,
+      "title": "Hamburger Bitcoin Stammtisch Special Event",
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/hamburger-bitcoin-stammtisch/event/3631",
-      "location": "Hamburg.",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wo wir uns zukünftig treffen?",
-      "link": "https://omaps.app/w4LUJzeT4p/Alstertanne",
+      "location": "Hamburg Sternschanze (Absinth Bar)",
+      "osm_name": "Absinth",
+      "osm_type": "node",
+      "osm_id": 2622684453,
+      "osm_address": "Absinth, 99, Schanzenstraße, Sternschanze, Altona, Hamburg, 20357, Deutschland",
+      "description": "Special Event: Bull Bitcoin Deutschland-Tour - Wir kommen auf dein Meetup.\nhttps://deutschlandtour.bullbitcoin.com/\nBuchvorstellung von „Die Bitcoin-Schule“ von Mathias „Matze“ Thieme mit Insider-Infos zur Entstehung und zu seinen Gedanken dahinter.",
+      "link": "https://absinth-bar.com/",
       "links": [
         {
-          "url": "https://omaps.app/w4LUJzeT4p/Alstertanne",
-          "label": null
+          "url": "https://absinth-bar.com/",
+          "label": "Absinth Bar"
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -5511,6 +5506,21 @@
     }
   },
   {
+    "name": "Kroměříž - Bitcoin Meetup",
+    "latLng": [
+      49.2984191,
+      17.3929804
+    ],
+    "url": null,
+    "city": "Kroměříž",
+    "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/kromeriz-bitcoin-meetup",
+    "twitter": null,
+    "event": null,
+    "style": {
+      "fill": "var(--color-neutral-50)"
+    }
+  },
+  {
     "name": "♠️ 21 HODL'em Poker",
     "latLng": [
       50.087811,
@@ -5850,10 +5860,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama",
     "twitter": null,
     "event": {
-      "id": 3400,
-      "start": "2026-12-01T09:00:00.000000Z",
+      "id": 3401,
+      "start": "2026-12-08T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3400",
+      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3401",
       "location": "Boquete, Panama",
       "osm_name": null,
       "osm_type": null,
@@ -5871,7 +5881,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "f1ef08bab56c9338dfeb4723b63eba904b83228ef5b1e80f67fdd29710eb132e"
+      "nostr_note": "2e9b2237a3617ab4ab8df5454790c739bbb4f7bdaa68fb6b3e9713aad5215fc1"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -6232,7 +6242,42 @@
     "city": "Indianapolis",
     "portalUrl": "https://portal.einundzwanzig.space/us/meetup/indy-bitcoin-meetup",
     "twitter": "IndyBitcoin",
-    "event": null,
+    "event": {
+      "id": 4139,
+      "start": "2026-12-03T00:00:00.000000Z",
+      "title": "Indy BitDevs #04",
+      "portalLink": "https://portal.einundzwanzig.space/us/meetup/indy-bitcoin-meetup/event/4139",
+      "location": null,
+      "osm_name": "Half Liter Beer & BBQ Hall",
+      "osm_type": "way",
+      "osm_id": 1365086571,
+      "osm_address": "Half Liter Beer & BBQ Hall, 5301, Winthrop Avenue, Meridian Kessler, Indianapolis, Washington Township, Marion County, Indiana, 46220, United States",
+      "description": "Indy BitDevs is a place for free and open Bitcoin education in Indianapolis, Indiana. Discussions will be technical in nature, but are open to people of all skill levels.\n\nIndy BitDevs is a smaller group with a technical focus that meets on the first Wednesday of each month.\n\nIndy Bitcoin Meetup is the main group the meets on the third Wednesday of the month.\n\nRecently, this group is focused on identifying and building projects that they perceive will help bitcoin or its users in the Indianapolis and Indiana area. If you want to share ideas with other builders, you are most welcome to attend.",
+      "link": "https://www.meetup.com/indianapolis-bitcoin-meetup/events/317651152/",
+      "links": [
+        {
+          "url": "https://www.meetup.com/indianapolis-bitcoin-meetup/events/317651152/",
+          "label": "meetup.com"
+        },
+        {
+          "url": "https://luma.com/indianapolis-bitcoin-meetup",
+          "label": "luma.com"
+        },
+        {
+          "url": "https://indybitcoinmeetup.com",
+          "label": "website"
+        },
+        {
+          "url": "https://x.com/IndyBitcoin",
+          "label": "x.com"
+        }
+      ],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": "afbdfb28a9792f8b665d2b527297fa0b827553939a3eac725bbb46a209d08c49"
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
