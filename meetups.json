@@ -1541,25 +1541,7 @@
     "city": "Gummersbach",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-gummersbach",
     "twitter": null,
-    "event": {
-      "id": 4138,
-      "start": "2026-12-02T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-gummersbach/event/4138",
-      "location": null,
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": null,
-      "link": null,
-      "links": [],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "99dbd1c36f3588334d39cdd80ff7bf68a11b4b82df17e60b862b5b28158ccb81"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -3821,30 +3803,7 @@
     "city": "Hamburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/hamburger-bitcoin-stammtisch",
     "twitter": null,
-    "event": {
-      "id": 3631,
-      "start": "2026-12-02T18:00:00.000000Z",
-      "title": "Hamburger Bitcoin Stammtisch Special Event",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/hamburger-bitcoin-stammtisch/event/3631",
-      "location": "Hamburg Sternschanze (Absinth Bar)",
-      "osm_name": "Absinth",
-      "osm_type": "node",
-      "osm_id": 2622684453,
-      "osm_address": "Absinth, 99, Schanzenstraße, Sternschanze, Altona, Hamburg, 20357, Deutschland",
-      "description": "Special Event: Bull Bitcoin Deutschland-Tour - Wir kommen auf dein Meetup.\nhttps://deutschlandtour.bullbitcoin.com/\nBuchvorstellung von „Die Bitcoin-Schule“ von Mathias „Matze“ Thieme mit Insider-Infos zur Entstehung und zu seinen Gedanken dahinter.",
-      "link": "https://absinth-bar.com/",
-      "links": [
-        {
-          "url": "https://absinth-bar.com/",
-          "label": "Absinth Bar"
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "db69c4f30469fe71639fe4a78d026cb1df3b5a63eac02e2658bd657fbc11e985"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5531,10 +5490,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 3793,
-      "start": "2026-12-02T18:30:00.000000Z",
+      "id": 3794,
+      "start": "2026-12-09T18:30:00.000000Z",
       "title": "Bitcoin Poker Therapy",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3793",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3794",
       "location": "online hra (anywhere) - [iOs | Android | Windows]",
       "osm_name": null,
       "osm_type": null,
@@ -5552,7 +5511,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "19686f999d83a93f7af911a9fb601afac5a984e5354f5bab9352ad89b2355b4d"
+      "nostr_note": "3afbdc2dfeea2e8d72b3c58feb97772f5376b9636b1947b9012d8219f2d3cfbd"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -6242,42 +6201,7 @@
     "city": "Indianapolis",
     "portalUrl": "https://portal.einundzwanzig.space/us/meetup/indy-bitcoin-meetup",
     "twitter": "IndyBitcoin",
-    "event": {
-      "id": 4139,
-      "start": "2026-12-03T00:00:00.000000Z",
-      "title": "Indy BitDevs #04",
-      "portalLink": "https://portal.einundzwanzig.space/us/meetup/indy-bitcoin-meetup/event/4139",
-      "location": null,
-      "osm_name": "Half Liter Beer & BBQ Hall",
-      "osm_type": "way",
-      "osm_id": 1365086571,
-      "osm_address": "Half Liter Beer & BBQ Hall, 5301, Winthrop Avenue, Meridian Kessler, Indianapolis, Washington Township, Marion County, Indiana, 46220, United States",
-      "description": "Indy BitDevs is a place for free and open Bitcoin education in Indianapolis, Indiana. Discussions will be technical in nature, but are open to people of all skill levels.\n\nIndy BitDevs is a smaller group with a technical focus that meets on the first Wednesday of each month.\n\nIndy Bitcoin Meetup is the main group the meets on the third Wednesday of the month.\n\nRecently, this group is focused on identifying and building projects that they perceive will help bitcoin or its users in the Indianapolis and Indiana area. If you want to share ideas with other builders, you are most welcome to attend.",
-      "link": "https://www.meetup.com/indianapolis-bitcoin-meetup/events/317651152/",
-      "links": [
-        {
-          "url": "https://www.meetup.com/indianapolis-bitcoin-meetup/events/317651152/",
-          "label": "meetup.com"
-        },
-        {
-          "url": "https://luma.com/indianapolis-bitcoin-meetup",
-          "label": "luma.com"
-        },
-        {
-          "url": "https://indybitcoinmeetup.com",
-          "label": "website"
-        },
-        {
-          "url": "https://x.com/IndyBitcoin",
-          "label": "x.com"
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "afbdfb28a9792f8b665d2b527297fa0b827553939a3eac725bbb46a209d08c49"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
