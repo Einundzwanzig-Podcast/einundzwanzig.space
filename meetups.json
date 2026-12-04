@@ -145,16 +145,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin",
     "twitter": null,
     "event": {
-      "id": 2651,
-      "start": "2026-12-03T18:00:00.000000Z",
+      "id": 2639,
+      "start": "2026-12-16T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin/event/2651",
-      "location": "Restaurant Friedel Richter",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin/event/2639",
+      "location": "Café Holzmarktperle",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Das älteste Bitcoin Meet-up der Welt. Stammtisch an jedem 1. Donnerstag im Monat, Torstraße 199, 10115 Berlin.",
+      "description": "Bitcoin am Holzmarkt (Holzmarktstraße 25, 10243 Berlin). Stammtisch an jedem 3. Mittwoch im Monat.",
       "link": "https://www.meetup.com/bitcoin-lab-berlin/",
       "links": [
         {
@@ -166,7 +166,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "5cfb333c4c3f95cd15ab015b865e95ed26e7c1e93acff40362403a076b821deb"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -235,7 +235,30 @@
     "city": "Dresden",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4143,
+      "start": "2026-12-10T18:00:00.000000Z",
+      "title": "Bitcoin Stammtisch Dresden",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden/event/4143",
+      "location": "Fährgarten Jhannstadt",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Alles rund um Bitcoin, nette Leute sowie Speis und Trank",
+      "link": "https://bitcoin-dresden.de/",
+      "links": [
+        {
+          "url": "https://bitcoin-dresden.de/",
+          "label": "Bitcoin Dresden"
+        }
+      ],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": "97f9ac244623d709d2ed9fa6a48907c1471f13854d3986f14a22b1ba63a0c02c"
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -932,30 +955,7 @@
     "city": "Bonn",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bonn",
     "twitter": null,
-    "event": {
-      "id": 3231,
-      "start": "2026-12-03T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bonn/event/3231",
-      "location": "The 9th, Sandkaule 9-11, 53111 Bonn (bei gutem Wetter an der Garage auf der Rückseite des Gebäudes",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Bonn Bitcoin Meetup",
-      "link": "https://t.me/einundzwanzig_bonn",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_bonn",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "6a52c4b5b7cde0191b0129daf1c8d46f3f04110dcaf577052d0db8c04176f2e6"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1100,7 +1100,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "4b3250aa140f7fc2e90069a6a7c807aff6e6ecbca5d976dba86331aaa1ce1f7e"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1116,7 +1116,34 @@
     "city": "Darmstadt",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-darmstadt",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4145,
+      "start": "2027-01-05T17:30:00.000000Z",
+      "title": "Meetup Einundzwanzig Darmstadt",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-darmstadt/event/4145",
+      "location": "Restaurant Fohlenhof, Kranichsteiner Str. 90, 64289 Darmstadt",
+      "osm_name": "Fohlenhof",
+      "osm_type": "node",
+      "osm_id": 415284784,
+      "osm_address": "Fohlenhof, 90, Kranichsteiner Straße, Universitätsviertel, Am Ziegelbusch, Darmstadt-Nord, Darmstadt, Hessen, 64289, Deutschland",
+      "description": "Unser ₿itcoin Meetup findet im Fohlenhof ab 18:30 Uhr statt.\nNeulinge und Plebs aus aller Welt sind herzlich willkommen.\nWir freuen uns auf regen Austausch.\nBesucht gerne unseren Telegramkanal: https://t.me/einundzwanzigda",
+      "link": "https://maps.app.goo.gl/7GjdXduKprtTxnJP6",
+      "links": [
+        {
+          "url": "https://maps.app.goo.gl/7GjdXduKprtTxnJP6",
+          "label": null
+        },
+        {
+          "url": "https://t.me/einundzwanzigda",
+          "label": null
+        }
+      ],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -2290,7 +2317,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -2371,10 +2398,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-moers",
     "twitter": null,
     "event": {
-      "id": 3200,
-      "start": "2026-12-03T17:00:00.000000Z",
+      "id": 3201,
+      "start": "2027-01-07T17:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-moers/event/3200",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-moers/event/3201",
       "location": "wird in der Telegram Gruppe bekanntgegeben",
       "osm_name": null,
       "osm_type": null,
@@ -2392,7 +2419,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "5702836262e1cc59f5030757e357e155f5d346e72bb044cfe501bb8bd895d14a"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3029,14 +3056,14 @@
     "event": {
       "id": 2783,
       "start": "2026-12-10T18:00:00.000000Z",
-      "title": null,
+      "title": "Glühwein und sonstige leckere Sachen",
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-roth-schwabach-weissenburg/event/2783",
       "location": "Schwabach Weihnachtsmarkt",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wir gehen wieder auf den Weihnachtsmarkt, und treffen uns am Lödels Glühweinstand.\nDer Termin könnte sich auch noch um eine Woche verschieben, genaueres wenn die Termine für den Markt bekannt sind.",
+      "osm_name": "Königstraße",
+      "osm_type": "way",
+      "osm_id": 5005339,
+      "osm_address": "Königstraße, Nasbach, Schwabach, Bayern, 91126, Deutschland",
+      "description": "Wir gehen wieder auf den Weihnachtsmarkt, und treffen uns am Lödels Glühweinstand. Wenn uns zu kalt wird hab ich noch nen Tisch in ner Kneipe reserviert.",
       "link": "https://verkehrsverein-schwabach.de/weihnachtsmarkt/",
       "links": [
         {
@@ -3048,7 +3075,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "095575b8498037bf392932d7abfec9468734c7ab6891e7b2ad99800432acbf1d"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3427,7 +3454,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "4f6b6a22c3c2e3f74a68f61340a67958441ab45c2f416a55ae39f8f1cf2ce1dc"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5291,7 +5318,25 @@
     "city": "Kyjov",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-kyjov",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4147,
+      "start": "2026-12-17T17:00:00.000000Z",
+      "title": "21 meetup #14",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-kyjov/event/4147",
+      "location": null,
+      "osm_name": "Kyjovský pivovar",
+      "osm_type": "way",
+      "osm_id": 180701550,
+      "osm_address": "Kyjovský pivovar, 596/64, třída Komenského, Nětčice, Kyjov, okres Hodonín, Jihomoravský kraj, 697 01, Česko",
+      "description": "Vzhledem ke svátkům a nejrůznějším vánočním večírkům vychází termín prosincového srazu jedině na čtvrtek 17. prosince 2026 v 18:00. Sešli bychom se zase v Kyjovském pivovaru, tentokrát ale bez pevného programu. Posedíme, překoštujeme pivní speciály a probereme, jestli bitcoin tedy už opravdu umřel...\n\nČas bude samozřejmě i na diskuse o novinkách v Bitcoinu, Jednadvacítce a vůbec.\nMožnost zapůjčení knih s Bitcoinovou tématikou.\nNováčci vítáni, rádi ohledně Bitcoinu poradíme, pomůžeme a odpovíme na otázky.\n\nDoražte v hojném počtu, ať to stojí za to!",
+      "link": null,
+      "links": [],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5370,32 +5415,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha",
     "twitter": null,
     "event": {
-      "id": 4096,
-      "start": "2026-12-03T17:00:00.000000Z",
-      "title": "Bitcoin meetup #30: Bitcoinové dědictví s Michaelem Haasem",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4096",
-      "location": null,
-      "osm_name": "Decada",
-      "osm_type": "node",
-      "osm_id": 2035703150,
-      "osm_address": "Decada, 876/10, Vacínova, Palmovka, Praha 8, obvod Praha 8, Praha, 180 00, Česko",
-      "description": "Co se stane s vašimi bitcoiny, až tu jednou nebudete? Na třicátém pražském bitcoin meetupu se s Michaelem Haasem z Trezoru zaměříme na bitcoinové dědictví a předání bitcoinů další generaci.\n\nProbereme praktické scénáře, možnosti i kompromisy mezi bezpečností, soukromím a jednoduchostí pro vaše blízké. Tématem budou také časové zámky, multisig a Miniscript. Prostor bude pro otázky a společnou diskusi.\n\nSetkání je určené zájemcům o self-custody, kteří chtějí přemýšlet o tom, jak bezpečně zpřístupnit bitcoiny svým dědicům.\n\nŘečník: Michael Haase, Senior Product Designer v Trezoru.\n\nČtvrtek 3. prosince 2026, 18:00–21:30. Cafe DECADA, Vacínova 876/10, Praha 8.\n\nRegistrace: https://luma.com/ji03ut7a\nRegistrace přes LNURL-auth: https://meetup.jednadvacet.org/events/6a7G171",
-      "link": "https://luma.com/ji03ut7a",
+      "id": 4023,
+      "start": "2026-12-15T18:00:00.000000Z",
+      "title": "Pokec o svobodě",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4023",
+      "location": "místo upřesníme",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
+      "link": "https://pokecosvobode.cz/",
       "links": [
         {
-          "url": "https://luma.com/ji03ut7a",
-          "label": "Registrace přes Luma"
-        },
-        {
-          "url": "https://meetup.jednadvacet.org/events/6a7G171",
-          "label": "Registrace přes LNURL-auth"
+          "url": "https://pokecosvobode.cz/",
+          "label": null
         }
       ],
       "attendees": null,
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "b124f110605d04320b36404522d5eba3d4a7b7a157b3f654731227980d9b256b"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5649,7 +5690,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "d1d2d98cbded263b258d54604e2bdd3d1b9b62b839f547c062d2d93ff11a57fe"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5695,25 +5736,7 @@
     "city": "Budapest",
     "portalUrl": "https://portal.einundzwanzig.space/hu/meetup/sidequest-bar-bitcoin-meetup",
     "twitter": "HUSZONEGYworld",
-    "event": {
-      "id": 4101,
-      "start": "2026-12-03T17:00:00.000000Z",
-      "title": "Budapesti meetup (SideQuest bár)",
-      "portalLink": "https://portal.einundzwanzig.space/hu/meetup/sidequest-bar-bitcoin-meetup/event/4101",
-      "location": "SideQuest bár, Klauzál u. 26–28.",
-      "osm_name": "SideQuest Bar",
-      "osm_type": "node",
-      "osm_id": 5931210486,
-      "osm_address": "SideQuest Bar, 26-28, Klauzál utca, Erzsébetváros, VII. kerület, Budapest, 1072, Magyarország",
-      "description": "Szeretnéd, ha a pénzed tényleg a tiéd lenne? A Bitcoin egy decentralizált, senki által nem irányított hálózat, ami épp ezt teszi lehetővé. Ha érdekel, de még bizonytalan vagy az első lépésekben, gyere el, és segítünk eligazodni. Kötetlen beszélgetés, kezdőket kifejezetten várunk!",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "13f0432bbdb171a8677719953f42e0a545d9dbdd521828dc5842ef818ffa2a26"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
