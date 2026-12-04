@@ -5288,7 +5288,25 @@
     "city": "Jihlava",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-jihlava",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4148,
+      "start": "2026-12-21T17:00:00.000000Z",
+      "title": "Jihlava - ₿EET UP",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-jihlava/event/4148",
+      "location": null,
+      "osm_name": "Jihlavský parlament na terasách",
+      "osm_type": "node",
+      "osm_id": 13970693389,
+      "osm_address": "Jihlavský parlament na terasách, Havlíčkova, Brtnické předměstí, Jihlava, okres Jihlava, Kraj Vysočina, 586 01, Česko",
+      "description": "Sraz oranžových Vysočíňanů. Vždy 21. v měsící, pokud konsenzus nebo Satoshi neurčí jinak (:",
+      "link": null,
+      "links": [],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
