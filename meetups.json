@@ -432,10 +432,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln",
     "twitter": null,
     "event": {
-      "id": 3582,
-      "start": "2026-12-05T09:00:00.000000Z",
+      "id": 3584,
+      "start": "2026-12-19T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln/event/3582",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln/event/3584",
       "location": "Clarenbachstr 2, 50931 Lindenthal",
       "osm_name": null,
       "osm_type": null,
@@ -453,7 +453,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "1f879493fd73ec0f07e29dacc2eb9ec59b43e7d64ccff43c21d04bc7bffd490b"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -515,10 +515,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg",
     "twitter": null,
     "event": {
-      "id": 2711,
-      "start": "2026-12-05T11:00:00.000000Z",
+      "id": 2712,
+      "start": "2026-12-12T11:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg/event/2711",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg/event/2712",
       "location": "Hamburg Stadtpark am Planetarium",
       "osm_name": null,
       "osm_type": null,
@@ -536,7 +536,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "a5a34dbd8c1fa3d70672c23e6d84a6cc6ad332d9e1b5e031b1448082c8737101"
+      "nostr_note": "07de109d37c8558dfa5ad79cd6cd01eeca3c9a1977addd265130c7dedb26ea47"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -553,10 +553,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hannover",
     "twitter": null,
     "event": {
-      "id": 2876,
-      "start": "2026-12-05T11:00:00.000000Z",
+      "id": 2887,
+      "start": "2026-12-19T11:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hannover/event/2876",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hannover/event/2887",
       "location": "Siehe Gruppe",
       "osm_name": null,
       "osm_type": null,
@@ -574,7 +574,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "0dac649fd96a522907da2b7458b6b51fc5ee0e27d02a38d191876d7e2304e701"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -864,7 +864,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "66a9b18135c03a9c6a4309dae5a386be79b8ebd03e09d808f716f2232f9112a1"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1173,30 +1173,7 @@
     "city": "Dingolfing",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-dingolfing-landau",
     "twitter": "Schlimmer0815",
-    "event": {
-      "id": 4105,
-      "start": "2026-12-04T17:30:00.000000Z",
-      "title": "Meetup",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-dingolfing-landau/event/4105",
-      "location": "Geier-Bräu, Marktplatz 48, 94419 Reisbach",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Am Freitag  4. Dezember ab 18:30 findet der 21. (🔥🔥🔥) Stammtisch Einundzwanzig Dingolfing-Landau in Reisbach beim Geier statt.",
-      "link": "https://t.me/dgf_einundzwanzig",
-      "links": [
-        {
-          "url": "https://t.me/dgf_einundzwanzig",
-          "label": null
-        }
-      ],
-      "attendees": null,
-      "might_attendees": null,
-      "nostr_attendees": null,
-      "nostr_might_attendees": null,
-      "nostr_note": "49ef23549ed5f2d9846e338271054c752e04060b6d50eb2f8028d888541b8dd0"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1274,30 +1251,7 @@
     "city": "Ellwangen",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-ellwangen",
     "twitter": null,
-    "event": {
-      "id": 2766,
-      "start": "2026-12-04T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-ellwangen/event/2766",
-      "location": "Ellwangen",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Meetup (Location wird in der Telegramgruppe immer aktuell bekannt gegeben.)",
-      "link": "https://t.me/+dHocs392vNJhY2Yy",
-      "links": [
-        {
-          "url": "https://t.me/+dHocs392vNJhY2Yy",
-          "label": null
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "d1a77aeebdf9925f6e357315aff0a5c2a4179e4f0552ffbbe966e43b540e342f"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1980,20 +1934,20 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4046,
-      "start": "2026-12-04T18:00:00.000000Z",
+      "id": 4111,
+      "start": "2026-12-06T13:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4046",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4111",
       "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Vortrag und Körperarbeit rund um Tibetan Pulsing",
-      "link": "https://bitcoinmetropole.com",
+      "description": "Schachturnier #02 in der Bitcoin Metropole.\n\nNach unserem ersten Turnier geht es in die zweite Runde: Bretter aufbauen, Uhren stellen, Züge überlegen. Egal ob du regelmäßig spielst oder nur ab und zu, jeder ist willkommen.\n\nSpannende Partien, faire Gegner und gute Gespräche zwischen den Runden. Komm vorbei und spiel mit!",
+      "link": "https://bitcoinmetropole.com/",
       "links": [
         {
-          "url": "https://bitcoinmetropole.com",
+          "url": "https://bitcoinmetropole.com/",
           "label": null
         }
       ],
@@ -2001,7 +1955,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "499973b0d953d6fcf90087edb0aba4d6cb871d761952a3eeb64173f25e3ba89b"
+      "nostr_note": "b0c17210e01cb8b6cf43a8b27582ee2fb5f863371cbd38a89b158aac5a66a5a0"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2317,7 +2271,7 @@
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 2,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -2520,7 +2474,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "6325ef00cf8ad9cc12efb8ea9ea4457c7f9d4b9ea3a2f322d56e2c0a71af9638"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2689,25 +2643,7 @@
     "city": "Oldenburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-oldenburg",
     "twitter": null,
-    "event": {
-      "id": 3165,
-      "start": "2026-12-04T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-oldenburg/event/3165",
-      "location": "Willersstraße 10-12, 26123 Oldenburg",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Bitcoin only Meetup! Wir treffen uns in der Meisterschule. Ab 19 Uhr gibt es einen Vortrag zum Thema DAC8.",
-      "link": null,
-      "links": [],
-      "attendees": null,
-      "might_attendees": null,
-      "nostr_attendees": null,
-      "nostr_might_attendees": null,
-      "nostr_note": "c495bf43efafa019068edc3c7a5cac1d0566ba278f7e0e3d956e7289dfb483b5"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -3517,7 +3453,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "9cd9d56e715df587c81821b322557fa85b067446415fbc497fc0afb89ec02f85"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5241,23 +5177,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno",
     "twitter": null,
     "event": {
-      "id": 4116,
-      "start": "2026-12-05T14:00:00.000000Z",
-      "title": "Crossborder Meetup",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/4116",
-      "location": null,
-      "osm_name": "Bitcoinmat",
-      "osm_type": "node",
-      "osm_id": 12836760538,
-      "osm_address": "Bitcoinmat, Nádražní, Brno-město, Brno-střed, Brno, okres Brno-město, Jihomoravský kraj, 601 69, Česko",
-      "description": "V sobotu máme v Brně další Crossborder Meetup. Máme potvrzenou účast z Vídně, ale zveme aj další města v okolí.\n\nProjdeme se adventními trhy a koukneme na [BTC místa v Brně](https://mapa.berubitcoin.cz).\n\nSraz je v 15:00 vedle (bohužel KYC) [bitcoinmatu na hlavním nádraží](https://maps.app.goo.gl/gVV2SnT5LkducknE6).",
-      "link": null,
-      "links": [],
+      "id": 3995,
+      "start": "2026-12-09T18:00:00.000000Z",
+      "title": "Pokec o svobodě",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3995",
+      "location": "Základní škola GEEK, s.r.o., Březinova 1361/14, 616 00 Brno-Žabovřesky, Česko",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
+      "link": "https://pokecosvobode.cz/",
+      "links": [
+        {
+          "url": "https://pokecosvobode.cz/",
+          "label": null
+        }
+      ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "e67da66bc966f7b2f3a96774e9eaf457bb1849a62ecc031951758377f8276de4"
+      "nostr_note": "5272db6d372d0dd8ba7f282a437c51988bf81a2e0fb5b76e9d6e6b154cce3621"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5437,7 +5378,7 @@
       "start": "2026-12-15T18:00:00.000000Z",
       "title": "Pokec o svobodě",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4023",
-      "location": "místo upřesníme",
+      "location": "LibertyLoft, Papírenská 120/12, 160 00 Praha 6-Bubeneč, Česko",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
