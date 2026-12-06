@@ -532,10 +532,10 @@
           "label": null
         }
       ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
+      "attendees": null,
+      "might_attendees": null,
+      "nostr_attendees": null,
+      "nostr_might_attendees": null,
       "nostr_note": "07de109d37c8558dfa5ad79cd6cd01eeca3c9a1977addd265130c7dedb26ea47"
     },
     "style": {
@@ -1204,23 +1204,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf",
     "twitter": null,
     "event": {
-      "id": 4142,
-      "start": "2026-12-05T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/4142",
-      "location": "Café Beethoven, Ackerstr. 106, 40223 Düsseldorf",
+      "id": 3755,
+      "start": "2026-12-23T18:00:00.000000Z",
+      "title": "",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
+      "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bull Bitcoin in Düsseldorf\n\nTheo Mogenet, Geschäftsführer Europa von Bull Bitcoin ist auf unserem (außerplanmäßigen) Meetup.\n\nNeben seinem Vortrag „Privatsphäre ist kein Verbrechen“ zeigt Theo die BULL Wallet und berichtet, wie die Klage gegen DAC8 steht. Im Anschluss stehen Theo und Marco (einundzwanzig & Bull Bitcoin) noch für ein Q&A bei einem frisch Gezapften zur Verfügung.\n\nWeitere Infos hier:\nhttps://deutschlandtour.bullbitcoin.com/",
-      "link": null,
-      "links": [],
+      "description": "Lockeres Meetup - Bitcoin only. Jeder ist willkommen der sich für Technik, Ökonomie oder sonstige Themen rund um Bitcoin interessiert. Neulinge sind ebenfalls willkommen. Voraussetzung: Gute Stimmung und Spass.\n\n\n(Keine Finanzberatung, keine Politik, keine Shitcoins)",
+      "link": "https://t.me/einundzwanzig_duesseldorf",
+      "links": [
+        {
+          "url": "https://t.me/einundzwanzig_duesseldorf",
+          "label": null
+        }
+      ],
       "attendees": null,
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "8046ff808988a0025566c246a0406a2bfe516f1e28fbb883304c8d835d6c3f7d"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1537,30 +1542,7 @@
     "city": "Hamburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hamburg",
     "twitter": null,
-    "event": {
-      "id": 3081,
-      "start": "2026-12-31T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hamburg/event/3081",
-      "location": "Hamburg",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wo wir uns zukünftig treffen???",
-      "link": "https://omaps.app/w4LUJzeT4p/Alstertanne",
-      "links": [
-        {
-          "url": "https://omaps.app/w4LUJzeT4p/Alstertanne",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": ""
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1804,7 +1786,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "64d7ce03e6ba6e7d6f048a9a58447fdc40d8dfcfb1beeda00ae39af18e117389"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1934,16 +1916,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4111,
-      "start": "2026-12-06T13:00:00.000000Z",
+      "id": 4112,
+      "start": "2026-12-09T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4111",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4112",
       "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Schachturnier #02 in der Bitcoin Metropole.\n\nNach unserem ersten Turnier geht es in die zweite Runde: Bretter aufbauen, Uhren stellen, Züge überlegen. Egal ob du regelmäßig spielst oder nur ab und zu, jeder ist willkommen.\n\nSpannende Partien, faire Gegner und gute Gespräche zwischen den Runden. Komm vorbei und spiel mit!",
+      "description": "Bitcoin für Einsteiger – mit Peter.\n\nDu hast schon oft von Bitcoin gehört, aber nie so richtig verstanden, worum es eigentlich geht? Dann ist dieser Vortrag genau richtig für dich.\n\nPeter erklärt einfach und ohne Fachchinesisch, was Bitcoin ist, warum es anders ist als normales Geld und wie du selbst sicher anfangen kannst. Keine Vorkenntnisse nötig, alle Fragen sind willkommen.\n\nDanach bleibt Zeit für Gespräche und deine persönlichen Fragen.",
       "link": "https://bitcoinmetropole.com/",
       "links": [
         {
@@ -1951,11 +1933,11 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "b0c17210e01cb8b6cf43a8b27582ee2fb5f863371cbd38a89b158aac5a66a5a0"
+      "nostr_note": "c7ecc5fd55448ec4117b5a16239ecfa63116b5b7c27eade84fe372373e54be7c"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2420,10 +2402,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-muenster",
     "twitter": "einundzwanzigMS",
     "event": {
-      "id": 2608,
-      "start": "2026-12-05T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-muenster/event/2608",
+      "id": 4030,
+      "start": "2027-01-02T18:00:00.000000Z",
+      "title": "BTC Meetup in Münster",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-muenster/event/4030",
       "location": "Wird in der Telegram Gruppe bekannt gegeben",
       "osm_name": null,
       "osm_type": null,
@@ -2436,7 +2418,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "0f6f14b66113968df9bbd1865be8429e51a5a19455fe18b526c9441d2baed575"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2498,8 +2480,8 @@
   {
     "name": "Einundzwanzig Norddeutschland",
     "latLng": [
-      53.24554,
-      9.83926
+      53.2458828,
+      9.8365154
     ],
     "url": "https://t.me/Einundzwanzig_Norden",
     "city": "Handeloh",
@@ -3211,8 +3193,8 @@
   {
     "name": "Einundzwanzig Schafstall",
     "latLng": [
-      53.24554,
-      9.83926
+      53.2458828,
+      9.8365154
     ],
     "url": "https://t.me/Einundzwanzig_Norden",
     "city": "Handeloh",
@@ -4331,28 +4313,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz",
     "twitter": "Einundzwanzig_L",
     "event": {
-      "id": 3969,
-      "start": "2026-12-05T17:00:00.000000Z",
-      "title": "Fachvortrag: LNURLCASH – Bargeld verschwindet. Freiheit nicht.",
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz/event/3969",
+      "id": 4013,
+      "start": "2026-12-30T17:00:00.000000Z",
+      "title": "Der letzte Block – Ein Jahr geht. Die Blockchain bleibt.",
+      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz/event/4013",
       "location": "bar21, Linz",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bargeld wird immer weiter zurückgedrängt – doch finanzielle Freiheit muss deshalb nicht verschwinden. Wie private, selbstbestimmte Zahlungen mit Bitcoin, Lightning und Ecash in der Praxis funktionieren, zeigt dieser Abend. Kein Vorwissen notwendig – offen für alle.",
-      "link": "https://www.bitcoin-club-linz.at/veranstaltungen/05-dezember-lnurl/",
+      "description": "Ein Jahr geht. Die Blockchain bleibt. Zum Jahresausklang treffen wir uns ein letztes Mal 2026 in der bar21: zurückblicken auf ein Jahr voller Vorträge, Workshops und Stammtische – und gemeinsam auf das nächste anstoßen. Offen für alle.",
+      "link": "https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/",
       "links": [
         {
-          "url": "https://www.bitcoin-club-linz.at/veranstaltungen/05-dezember-lnurl/",
+          "url": "https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/",
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "93e7423a630c0bd884ae87864ea3fd48468bce27f509a32f0d1e13d86a6e9ac0"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
