@@ -253,7 +253,7 @@
           "label": "Bitcoin Dresden"
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -860,7 +860,7 @@
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 3,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1349,7 +1349,7 @@
           "label": null
         }
       ],
-      "attendees": 6,
+      "attendees": 11,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1447,7 +1447,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1820,7 +1820,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -2625,7 +2625,25 @@
     "city": "Oldenburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-oldenburg",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4149,
+      "start": "2027-01-08T17:00:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-oldenburg/event/4149",
+      "location": "Glut und Wasser, Stau 91, Oldenburg, DE 26122",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Bitcoin Meetup des Einundzwanzig Vereins in Oldenburg. Lockere Runde bei Speis und Trank. Offen für alle!",
+      "link": null,
+      "links": [],
+      "attendees": null,
+      "might_attendees": null,
+      "nostr_attendees": null,
+      "nostr_might_attendees": null,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -2989,8 +3007,8 @@
           "label": null
         }
       ],
-      "attendees": 2,
-      "might_attendees": 0,
+      "attendees": 3,
+      "might_attendees": 1,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
       "nostr_note": "095575b8498037bf392932d7abfec9468734c7ab6891e7b2ad99800432acbf1d"
@@ -4938,10 +4956,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/ch/meetup/einundzwanzig-ostschweiz",
     "twitter": null,
     "event": {
-      "id": 3897,
-      "start": "2026-12-06T18:00:00.000000Z",
+      "id": 3898,
+      "start": "2027-01-06T18:00:00.000000Z",
       "title": "EINUNDZWANZIG Bitcoin Meetup Ostschweiz",
-      "portalLink": "https://portal.einundzwanzig.space/ch/meetup/einundzwanzig-ostschweiz/event/3897",
+      "portalLink": "https://portal.einundzwanzig.space/ch/meetup/einundzwanzig-ostschweiz/event/3898",
       "location": "TBD",
       "osm_name": null,
       "osm_type": null,
@@ -4954,7 +4972,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "7dfeb1b3d73933ffdf9da8b3aadec7310fe6238056dac1759cee26ba09c0ccff"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
