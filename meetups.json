@@ -1448,7 +1448,7 @@
         }
       ],
       "attendees": 1,
-      "might_attendees": 0,
+      "might_attendees": 1,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
       "nostr_note": ""
@@ -1673,30 +1673,7 @@
     "city": "Hennef",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hennef",
     "twitter": null,
-    "event": {
-      "id": 4141,
-      "start": "2026-12-08T18:00:00.000000Z",
-      "title": "Dezember Bitcoin MeetUp Hennef",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hennef/event/4141",
-      "location": "53773 Hennef",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Das letzte MeetUp im Jahr 2026.\nWer ist dabei?\nWeitere Infos und MeetUp-Location in unserem Telegram-Kanal.",
-      "link": "https://t.me/einundzwanzig_hennef",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_hennef",
-          "label": null
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "5573865cfa26bf2e9ec4ea7d699ab2229228de84bc50549e25027a667ada7e0a"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1803,10 +1780,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hochtaunuskreis",
     "twitter": null,
     "event": {
-      "id": 3667,
-      "start": "2026-12-08T17:30:00.000000Z",
+      "id": 3668,
+      "start": "2027-01-12T17:30:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hochtaunuskreis/event/3667",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hochtaunuskreis/event/3668",
       "location": "Bembel & Gretel, Marktpl. 7, 61250 Usingen",
       "osm_name": null,
       "osm_type": null,
@@ -1820,11 +1797,11 @@
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "24afa64082bd5aee06ce3ccf001751262be3a4814944733c980fe4e14dffc567"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2045,24 +2022,24 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln",
     "twitter": null,
     "event": {
-      "id": 3100,
-      "start": "2026-12-17T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln/event/3100",
-      "location": "Markthalle Körnerstraße, Körnerstraße 21, 50823 Köln, siehe Telegram-Gruppe",
+      "id": 4187,
+      "start": "2026-12-09T16:30:00.000000Z",
+      "title": "Bitcoin, Privatsphäre & Multisig",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln/event/4187",
+      "location": "Alte Feuerwache - Kleines Forum Melchiorstraße 3, Köln",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "₿ Einundzwanzig Köln · Bitcoin-Meetup am 17. Dezember\n\nWir führen die Einundzwanzig-Meetups in der Markthalle fort und laden euch zu einem besonderen Vortragsabend mit Fardad Hooghoughi ein.\n\n🎤 Der Köder muss dem Fisch schmecken\nWarum Bitcoin in der Politik Organisation braucht\n\nWenn ein Gesetzentwurf auf dem Tisch liegt, sind viele Weichen schon gestellt. Wie können Bitcoiner ihre Themen früher einbringen? Wer entscheidet in Berlin wirklich? Und was kann jeder Einzelne über den Bitcoin Bundesverband beitragen?\n\nFardad ist Jurist, Bitcoiner und seit Kurzem geschäftsführendes Vorstandsmitglied des Bitcoin Bundesverbands. Er bringt langjährige politische Erfahrung aus der FDP mit und hat in der Taskforce zur Petition proHaltefrist mitgearbeitet. Im Vortrag gibt er Einblicke, wie politische Entscheidungen entstehen und wie der Verband Fachwissen und Stimmen bündelt, um frühzeitig mitzureden.\n\n  📅 Donnerstag, 17.12.2026\n  🕖 Ab 19 Uhr · Vortragsbeginn gegen 19:30 Uhr\n  📍 Markthalle · Körnerstraße 21 · 50823 Köln-Ehrenfeld\n  🍽️ Offenes Catering auf Value-for-Value-Basis\n  🍺 Beer of Satoshi für 2,10 € pro Flasche\n\nKommt vorbei, bringt eure Fragen mit und sagt’s weiter. Wir freuen uns auf euch!",
-      "link": "https://t.me/einundzwanzig_koeln",
+      "description": "BITCOIN, PRIVATSPHÄRE & MULTISIG\n\nAm 09.12.2026 um 17:30 Uhr laden wir euch wieder in die Alte Feuerwache in Köln ein. Diesmal mit zwei Programmpunkten:\n\n🔐 1. Vortrag: „Privatsphäre ist kein Verbrechen“\n\nTheo Mogenet – Geschäftsführer Europa von Bull Bitcoin\n\nWie steht es um unsere finanzielle Privatsphäre? Was bedeutet DAC8 für Bitcoin-Nutzer und welche Konsequenzen hat die zunehmende Überwachung?\n\nIm Anschluss gibt es eine offene Fragerunde mit Theo.\n\n🔑 2. MultiSig Workshop mit Marco\n\nHier wird es praktisch! Statt nur über MultiSig zu reden, wollen wir gemeinsam eine Demo durchführen:\n\nWir bringen Hardware-Wallets mit\nWir setzen gemeinsam in der Gruppe ein MultiSig-Wallet auf.\nWir schauen uns den Wallet-Descriptor genauer an.\nWir erstellen und signieren gemeinsam einige Transaktionen (TX).\n\nZiel ist es, MultiSig nicht nur theoretisch zu verstehen, sondern den Ablauf und die technischen Zusammenhänge selbst zu erleben.\n\n📍 Location:\nAlte Feuerwache - Kleines Forum\nMelchiorstraße 3, Köln",
+      "link": "https://t.me/einundzwanzig_koeln/24382",
       "links": [
         {
-          "url": "https://t.me/einundzwanzig_koeln",
+          "url": "https://t.me/einundzwanzig_koeln/24382",
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -2635,7 +2612,7 @@
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bitcoin Meetup des Einundzwanzig Vereins in Oldenburg. Lockere Runde bei Speis und Trank. Offen für alle!",
+      "description": "Bitcoin Meetup des Einundzwanzig Vereins in Oldenburg. Lockere Runde bei Speis und Trank. Offen für alle! Schnitzel, Burger, Bier und coole Leute!",
       "link": null,
       "links": [],
       "attendees": null,
@@ -3007,8 +2984,8 @@
           "label": null
         }
       ],
-      "attendees": 3,
-      "might_attendees": 1,
+      "attendees": 5,
+      "might_attendees": 2,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
       "nostr_note": "095575b8498037bf392932d7abfec9468734c7ab6891e7b2ad99800432acbf1d"
@@ -5375,8 +5352,8 @@
     "twitter": null,
     "event": {
       "id": 4023,
-      "start": "2026-12-15T18:00:00.000000Z",
-      "title": "Pokec o svobodě",
+      "start": "2026-12-15T17:00:00.000000Z",
+      "title": "Pokec o Svobodě v Liberty Loftu",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4023",
       "location": "LibertyLoft, Papírenská 120/12, 160 00 Praha 6-Bubeneč, Česko",
       "osm_name": null,
@@ -5801,10 +5778,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama",
     "twitter": null,
     "event": {
-      "id": 3401,
-      "start": "2026-12-08T09:00:00.000000Z",
+      "id": 3402,
+      "start": "2026-12-15T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3401",
+      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3402",
       "location": "Boquete, Panama",
       "osm_name": null,
       "osm_type": null,
@@ -5822,7 +5799,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "2e9b2237a3617ab4ab8df5454790c739bbb4f7bdaa68fb6b3e9713aad5215fc1"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
