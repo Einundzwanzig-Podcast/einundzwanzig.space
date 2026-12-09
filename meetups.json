@@ -788,7 +788,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1204,23 +1204,18 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf",
     "twitter": null,
     "event": {
-      "id": 3755,
-      "start": "2026-12-23T18:00:00.000000Z",
-      "title": "",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
-      "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
+      "id": 4188,
+      "start": "2026-12-11T18:00:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/4188",
+      "location": "Café Beethoven, Ackerstraße 106, 40223 Düsseldorf",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Lockeres Meetup - Bitcoin only. Jeder ist willkommen der sich für Technik, Ökonomie oder sonstige Themen rund um Bitcoin interessiert. Neulinge sind ebenfalls willkommen. Voraussetzung: Gute Stimmung und Spass.\n\n\n(Keine Finanzberatung, keine Politik, keine Shitcoins)",
-      "link": "https://t.me/einundzwanzig_duesseldorf",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_duesseldorf",
-          "label": null
-        }
-      ],
+      "description": "Freitags Meetup: Pommes, Bier, Bitcoin",
+      "link": null,
+      "links": [],
       "attendees": null,
       "might_attendees": null,
       "nostr_attendees": null,
@@ -1893,16 +1888,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4112,
-      "start": "2026-12-09T18:00:00.000000Z",
+      "id": 4114,
+      "start": "2026-12-11T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4112",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4114",
       "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bitcoin für Einsteiger – mit Peter.\n\nDu hast schon oft von Bitcoin gehört, aber nie so richtig verstanden, worum es eigentlich geht? Dann ist dieser Vortrag genau richtig für dich.\n\nPeter erklärt einfach und ohne Fachchinesisch, was Bitcoin ist, warum es anders ist als normales Geld und wie du selbst sicher anfangen kannst. Keine Vorkenntnisse nötig, alle Fragen sind willkommen.\n\nDanach bleibt Zeit für Gespräche und deine persönlichen Fragen.",
+      "description": "Einundzwanzig Meetup mit Vortrag: Bitcoin für Familien.\n\nUnser monatliches 21 Meetup in der Bitcoin Metropole, diesmal mit einem besonderen Thema. Michael Wolf von Bitcoinlighthouse spricht über „Bitcoin für Familien – Gemeinsam halten, sicher verwahren“.\n\nWie sichert man Bitcoin so, dass die Familie im Ernstfall darauf zugreifen kann? Wie spricht man mit Partner und Kindern darüber? Michael zeigt einfache, praktische Wege, ohne Fachchinesisch.\n\nDanach Fragen, Austausch und gemütliches Beisammensein mit der Community. Familien sind herzlich willkommen!",
       "link": "https://bitcoinmetropole.com/",
       "links": [
         {
@@ -1910,11 +1905,11 @@
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "c7ecc5fd55448ec4117b5a16239ecfa63116b5b7c27eade84fe372373e54be7c"
+      "nostr_note": "f47cbf650cdd0217c4950ba471661dfa0f6914845a15c9bdaa5a3ec852eb7b42"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2022,24 +2017,24 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln",
     "twitter": null,
     "event": {
-      "id": 4187,
-      "start": "2026-12-09T16:30:00.000000Z",
-      "title": "Bitcoin, Privatsphäre & Multisig",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln/event/4187",
-      "location": "Alte Feuerwache - Kleines Forum Melchiorstraße 3, Köln",
+      "id": 3100,
+      "start": "2026-12-17T18:00:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koeln/event/3100",
+      "location": "Markthalle Körnerstraße, Körnerstraße 21, 50823 Köln, siehe Telegram-Gruppe",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "BITCOIN, PRIVATSPHÄRE & MULTISIG\n\nAm 09.12.2026 um 17:30 Uhr laden wir euch wieder in die Alte Feuerwache in Köln ein. Diesmal mit zwei Programmpunkten:\n\n🔐 1. Vortrag: „Privatsphäre ist kein Verbrechen“\n\nTheo Mogenet – Geschäftsführer Europa von Bull Bitcoin\n\nWie steht es um unsere finanzielle Privatsphäre? Was bedeutet DAC8 für Bitcoin-Nutzer und welche Konsequenzen hat die zunehmende Überwachung?\n\nIm Anschluss gibt es eine offene Fragerunde mit Theo.\n\n🔑 2. MultiSig Workshop mit Marco\n\nHier wird es praktisch! Statt nur über MultiSig zu reden, wollen wir gemeinsam eine Demo durchführen:\n\nWir bringen Hardware-Wallets mit\nWir setzen gemeinsam in der Gruppe ein MultiSig-Wallet auf.\nWir schauen uns den Wallet-Descriptor genauer an.\nWir erstellen und signieren gemeinsam einige Transaktionen (TX).\n\nZiel ist es, MultiSig nicht nur theoretisch zu verstehen, sondern den Ablauf und die technischen Zusammenhänge selbst zu erleben.\n\n📍 Location:\nAlte Feuerwache - Kleines Forum\nMelchiorstraße 3, Köln",
-      "link": "https://t.me/einundzwanzig_koeln/24382",
+      "description": "₿ Einundzwanzig Köln · Bitcoin-Meetup am 17. Dezember\n\nWir führen die Einundzwanzig-Meetups in der Markthalle fort und laden euch zu einem besonderen Vortragsabend mit Fardad Hooghoughi ein.\n\n🎤 Der Köder muss dem Fisch schmecken\nWarum Bitcoin in der Politik Organisation braucht\n\nWenn ein Gesetzentwurf auf dem Tisch liegt, sind viele Weichen schon gestellt. Wie können Bitcoiner ihre Themen früher einbringen? Wer entscheidet in Berlin wirklich? Und was kann jeder Einzelne über den Bitcoin Bundesverband beitragen?\n\nFardad ist Jurist, Bitcoiner und seit Kurzem geschäftsführendes Vorstandsmitglied des Bitcoin Bundesverbands. Er bringt langjährige politische Erfahrung aus der FDP mit und hat in der Taskforce zur Petition proHaltefrist mitgearbeitet. Im Vortrag gibt er Einblicke, wie politische Entscheidungen entstehen und wie der Verband Fachwissen und Stimmen bündelt, um frühzeitig mitzureden.\n\n  📅 Donnerstag, 17.12.2026\n  🕖 Ab 19 Uhr · Vortragsbeginn gegen 19:30 Uhr\n  📍 Markthalle · Körnerstraße 21 · 50823 Köln-Ehrenfeld\n  🍽️ Offenes Catering auf Value-for-Value-Basis\n  🍺 Beer of Satoshi für 2,10 € pro Flasche\n\nKommt vorbei, bringt eure Fragen mit und sagt’s weiter. Wir freuen uns auf euch!",
+      "link": "https://t.me/einundzwanzig_koeln",
       "links": [
         {
-          "url": "https://t.me/einundzwanzig_koeln/24382",
+          "url": "https://t.me/einundzwanzig_koeln",
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -2984,7 +2979,7 @@
           "label": null
         }
       ],
-      "attendees": 5,
+      "attendees": 6,
       "might_attendees": 2,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -5154,28 +5149,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno",
     "twitter": null,
     "event": {
-      "id": 3995,
-      "start": "2026-12-09T18:00:00.000000Z",
-      "title": "Pokec o svobodě",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3995",
-      "location": "Základní škola GEEK, s.r.o., Březinova 1361/14, 616 00 Brno-Žabovřesky, Česko",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
-      "link": "https://pokecosvobode.cz/",
+      "id": 3907,
+      "start": "2026-12-11T13:30:00.000000Z",
+      "title": "Vánoční Ježkův jam",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3907",
+      "location": null,
+      "osm_name": "Ježek bez klece",
+      "osm_type": "node",
+      "osm_id": 14213098116,
+      "osm_address": "Ježek bez klece, 6a, Lidická, Zábrdovice, Brno-střed, Brno, okres Brno-město, Jihomoravský kraj, 602 00, Česko",
+      "description": "Srdečně vás zveme na náš tradiční Ježkův jam. Těšit se můžete na:\n\n- báječné občerstvení\n- deskovky\n- hudební vystoupení\n- společné povídání a zpívání\n- Urzovu besedu na téma hierarchie\n\nJežek obvykle není přístupný veřejnosti, ani nemá veřejné dny otevřených dveří jako jiné školy. Jam je tedy nejjednodušší příležitost jak se do této svobodné školy podívat.",
+      "link": "https://www.facebook.com/events/1500634838687248",
       "links": [
         {
-          "url": "https://pokecosvobode.cz/",
-          "label": null
+          "url": "https://www.facebook.com/events/1500634838687248",
+          "label": "Facebook událost"
         }
       ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "5272db6d372d0dd8ba7f282a437c51988bf81a2e0fb5b76e9d6e6b154cce3621"
+      "nostr_note": "ccb10ee5dc673ae7ecd879334064c5aec3867c48fe5d1d6f6d41cd618c91ace1"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5467,10 +5462,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 3794,
-      "start": "2026-12-09T18:30:00.000000Z",
+      "id": 3795,
+      "start": "2026-12-16T18:30:00.000000Z",
       "title": "Bitcoin Poker Therapy",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3794",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3795",
       "location": "online hra (anywhere) - [iOs | Android | Windows]",
       "osm_name": null,
       "osm_type": null,
@@ -5488,7 +5483,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "3afbdc2dfeea2e8d72b3c58feb97772f5376b9636b1947b9012d8219f2d3cfbd"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
