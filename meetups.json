@@ -236,28 +236,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden",
     "twitter": null,
     "event": {
-      "id": 4143,
-      "start": "2026-12-10T18:00:00.000000Z",
+      "id": 4144,
+      "start": "2026-12-21T18:00:00.000000Z",
       "title": "Bitcoin Stammtisch Dresden",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden/event/4143",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden/event/4144",
       "location": "Fährgarten Jhannstadt",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Alles rund um Bitcoin, nette Leute sowie Speis und Trank",
+      "description": "Aufgrund der häufgen Familientreffen zum regulären Termin mal ein paar Tage eher…\nAustausch rund um Bitcoin mit netten Menschen bei Speis und Trank",
       "link": "https://bitcoin-dresden.de/",
       "links": [
         {
           "url": "https://bitcoin-dresden.de/",
-          "label": "Bitcoin Dresden"
+          "label": "Website"
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "97f9ac244623d709d2ed9fa6a48907c1471f13854d3986f14a22b1ba63a0c02c"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -1078,30 +1078,7 @@
     "city": "Cottbus",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-cottbus-bitcoin-stammtisch",
     "twitter": null,
-    "event": {
-      "id": 3349,
-      "start": "2026-12-10T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-cottbus-bitcoin-stammtisch/event/3349",
-      "location": "RK Endspurt 1909 Cottbus e.V. Dresdener Str. 18 03050 Cottbus",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wir sind der lokale Bitcoin Stammtisch für Cottbus.\n\nInteresse mitbringen reicht.",
-      "link": "https://t.me/einundzwanzig_cb",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_cb",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "4b3250aa140f7fc2e90069a6a7c807aff6e6ecbca5d976dba86331aaa1ce1f7e"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -2961,30 +2938,7 @@
     "city": "Roth",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-roth-schwabach-weissenburg",
     "twitter": null,
-    "event": {
-      "id": 2783,
-      "start": "2026-12-10T18:00:00.000000Z",
-      "title": "Glühwein und sonstige leckere Sachen",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-roth-schwabach-weissenburg/event/2783",
-      "location": "Schwabach Weihnachtsmarkt",
-      "osm_name": "Königstraße",
-      "osm_type": "way",
-      "osm_id": 5005339,
-      "osm_address": "Königstraße, Nasbach, Schwabach, Bayern, 91126, Deutschland",
-      "description": "Wir gehen wieder auf den Weihnachtsmarkt, und treffen uns am Lödels Glühweinstand. Wenn uns zu kalt wird hab ich noch nen Tisch in ner Kneipe reserviert.",
-      "link": "https://verkehrsverein-schwabach.de/weihnachtsmarkt/",
-      "links": [
-        {
-          "url": "https://verkehrsverein-schwabach.de/weihnachtsmarkt/",
-          "label": null
-        }
-      ],
-      "attendees": 6,
-      "might_attendees": 2,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "095575b8498037bf392932d7abfec9468734c7ab6891e7b2ad99800432acbf1d"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -3340,30 +3294,7 @@
     "city": "Stormarn",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-stormarn",
     "twitter": null,
-    "event": {
-      "id": 2810,
-      "start": "2026-12-10T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-stormarn/event/2810",
-      "location": "RamRob Ahrensburg",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Moin und willkommen beim Meetup Einundzwanzig Stormarn! Wir treffen uns jeden 2. Donnerstag im Monat ab 18:00 Uhr im Ramrob Ahrensburg, bei leckerem Essen und guten Getränken, um über Bitcoin und die Welt zu sprechen - kommt gerne rum!",
-      "link": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-stormarn",
-      "links": [
-        {
-          "url": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-stormarn",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "4f6b6a22c3c2e3f74a68f61340a67958441ab45c2f416a55ae39f8f1cf2ce1dc"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -5604,25 +5535,7 @@
     "city": "Budapest",
     "portalUrl": "https://portal.einundzwanzig.space/hu/meetup/budabit-cypherpunk-meetup",
     "twitter": "",
-    "event": {
-      "id": 4102,
-      "start": "2026-12-10T18:00:00.000000Z",
-      "title": "Évzáró",
-      "portalLink": "https://portal.einundzwanzig.space/hu/meetup/budabit-cypherpunk-meetup/event/4102",
-      "location": "XI. kerületi klubhelyiség (Five)",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Dec 10 évzáró meetup!\nEste 7től\nHa címet nem tudod írj privátban!",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "d1d2d98cbded263b258d54604e2bdd3d1b9b62b839f547c062d2d93ff11a57fe"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
