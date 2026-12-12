@@ -530,10 +530,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg",
     "twitter": null,
     "event": {
-      "id": 2712,
-      "start": "2026-12-12T11:00:00.000000Z",
+      "id": 2713,
+      "start": "2026-12-19T11:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg/event/2712",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg/event/2713",
       "location": "Hamburg Stadtpark am Planetarium",
       "osm_name": null,
       "osm_type": null,
@@ -551,7 +551,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "07de109d37c8558dfa5ad79cd6cd01eeca3c9a1977addd265130c7dedb26ea47"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -883,7 +883,25 @@
     "city": "Bensheim",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bensheim",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4190,
+      "start": "2026-12-17T18:00:00.000000Z",
+      "title": "Letzter Stammtisch 2026",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bensheim/event/4190",
+      "location": "Alte Dorfmühle - Bensheim-Auerbach",
+      "osm_name": "Alte Dorfmühle",
+      "osm_type": "way",
+      "osm_id": 187265210,
+      "osm_address": "Alte Dorfmühle, 71, Bachgasse, Auerbach, Bensheim, Kreis Bergstraße, Hessen, 64625, Deutschland",
+      "description": "Monatliches Meetup - für Dezember außerhalb des normalen Turnus. Sonst immer der 2. Montag im Monat.",
+      "link": null,
+      "links": [],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1413,7 +1431,7 @@
         }
       ],
       "attendees": 1,
-      "might_attendees": 1,
+      "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
       "nostr_note": ""
@@ -1706,30 +1724,7 @@
     "city": "Furtwangen / Linach",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hochschwarzwald",
     "twitter": null,
-    "event": {
-      "id": 3180,
-      "start": "2026-12-12T16:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hochschwarzwald/event/3180",
-      "location": "Wird im Telegram-Kanal bekannt gegeben",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Monatliches Bitcoin Meetup Hochschwarzwald\n\nLocation wird im Telegram-Kanal bekanntgegeben!\nTritt unserem Kanal bei und bleib informiert.",
-      "link": "https://t.me/+DFWMJUsN0GhhOTky",
-      "links": [
-        {
-          "url": "https://t.me/+DFWMJUsN0GhhOTky",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "64d7ce03e6ba6e7d6f048a9a58447fdc40d8dfcfb1beeda00ae39af18e117389"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1858,16 +1853,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4048,
-      "start": "2026-12-12T17:30:00.000000Z",
+      "id": 4113,
+      "start": "2026-12-13T14:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4048",
-      "location": "Bitcoin metropole, Rathausstraße 2, Kempten 87435",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4113",
+      "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Startgeld 5 € (Euro oder sats), der ganze Pot geht an die Gewinner.\nQuizabend in der Bitcoin Metropole. Startgeld 5 € (Euro oder sats), der ganze Pot geht an die Gewinner. Einzeln gespielt, keine Teams",
+      "description": "Bitcoin für Einsteiger – mit Peter.\n\nDu hast schon oft von Bitcoin gehört, aber nie so richtig verstanden, worum es eigentlich geht? Dann ist dieser Vortrag genau richtig für dich.\n\nPeter erklärt einfach und ohne Fachchinesisch, was Bitcoin ist, warum es anders ist als normales Geld und wie du selbst sicher anfangen kannst. Keine Vorkenntnisse nötig, alle Fragen sind willkommen.\n\nDanach bleibt Zeit für Gespräche und deine persönlichen Fragen.",
       "link": "https://bitcoinmetropole.com/",
       "links": [
         {
@@ -1875,11 +1870,11 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "391121a983c55bbf5e3ea4784ddfcc53337f21ecfc81d9d3e0e7ea0d1a3e361f"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2376,30 +2371,7 @@
     "city": "Neubrandenburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-neubrandenburg",
     "twitter": null,
-    "event": {
-      "id": 3927,
-      "start": "2026-12-12T12:21:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-neubrandenburg/event/3927",
-      "location": "Wasserski-Seilbahn Neubrandenburg",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Charity-Eisbaden, Gemeinsam für unsere Kinder 🧊❤️\n\nGemeinsam mit Einundzwanzig Neubrandenburg gehen wir an der Wasserski-Seilbahn Neubrandenburg für den guten Zweck ins kalte Wasser. Mit unseren Eisbade-Events sammeln wir für regionale Kinder- und Jugendprojekte.\n\nFür warme Getränke und Waffeln ist gegen Gebühr gesorgt. Wer unsere Aktion unterstützen möchte, kann bereits ab dem ersten Eisbaden unseren Spendentopf mitfüllen.\n\nOb Bitcoiner, Eisbader, Unterstützer oder neugieriger Zuschauer, jeder ist willkommen!\n\nKommt vorbei, verlasst eure Komfortzone, traut euch ins kalte Wasser und tut dabei Gutes für unsere Kinder. 🧊💪❤️\n\nGemeinsam für unsere Kinder.",
-      "link": "https://einundzwanzig-charity-eisbaden.de/",
-      "links": [
-        {
-          "url": "https://einundzwanzig-charity-eisbaden.de/",
-          "label": null
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "6325ef00cf8ad9cc12efb8ea9ea4457c7f9d4b9ea3a2f322d56e2c0a71af9638"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -4342,30 +4314,7 @@
     "city": "Salzburg",
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-salzburg",
     "twitter": "21Salzburg",
-    "event": {
-      "id": 4028,
-      "start": "2026-12-12T18:00:00.000000Z",
-      "title": "Bitcoin, Punch & Blocks: Xmas Ho-Ho-HoDL",
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-salzburg/event/4028",
-      "location": "₿onami. BAR. RESTAURANT.",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "₿ Einundzwanzig Salzburg - Bitcoin Meetup ₿ Wann: Samstag, 12.12.26, ab 19h Wo: ₿onami. BAR. RESTAURANT., Münchener Str. 12, 83395 Freilassing, Deutschland",
-      "link": "https://www.bonami-freilassing.de/",
-      "links": [
-        {
-          "url": "https://www.bonami-freilassing.de/",
-          "label": null
-        }
-      ],
-      "attendees": 3,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": ""
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
