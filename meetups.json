@@ -45,6 +45,21 @@
     }
   },
   {
+    "name": "21Aurich",
+    "latLng": [
+      53.5122853,
+      7.3915287
+    ],
+    "url": "https://t.me/Einundzwanzig_Ostriesland",
+    "city": "Aurich",
+    "portalUrl": "https://portal.einundzwanzig.space/de/meetup/21aurich",
+    "twitter": null,
+    "event": null,
+    "style": {
+      "fill": "var(--color-neutral-50)"
+    }
+  },
+  {
     "name": "21Bissendorf (est. 798421)",
     "latLng": [
       52.27196,
@@ -838,34 +853,7 @@
     "city": "Bad Kissingen",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bad-kissingen",
     "twitter": "SunshineFreak",
-    "event": {
-      "id": 3358,
-      "start": "2026-12-11T17:21:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bad-kissingen/event/3358",
-      "location": "Nostos Reiterswiesen Bad Kissingen",
-      "osm_name": "Bad Kissingen",
-      "osm_type": "relation",
-      "osm_id": 383698,
-      "osm_address": "Bad Kissingen, Landkreis Bad Kissingen, Bayern, 97688, Deutschland",
-      "description": "Meetup Bad Kissingen und Umgebung!\nImmer am dritten Freitag des Monats im \"Nostos\" Reiterswiesen.\nStart um 18.21 Uhr. \nLockere Atmosphäre, ungezwungen, im seperaten Raum.\nKleine Vorträge, Workshops oder größere Veranstaltung werden hier geplant. \nBesondere Abende, wie Bitcoin PizzaDay, Bitcoin Wanderung zur Heckenwirtschaft, Bitcoin Picknick oder Weihnachtsfeier!\nKomm und sei dabei. \nJeder ist herzlich Willkommen.\nNo Coiner wie Toxic Maxi.\nBringt eure Freunde mit :)\n\nFür andere aktuelle Locations, oder mögliche Termin Verschiebungen, schaut nach dem angepinnten Beitrag in unserer Telegramm Gruppe!",
-      "link": "https://t.me/einundzwanzig_BadKissingen",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzig_BadKissingen",
-          "label": null
-        },
-        {
-          "url": "https://maps.app.goo.gl/KGG2pg41YbtzVcgXA?g_st=ac",
-          "label": null
-        }
-      ],
-      "attendees": 3,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "66a9b18135c03a9c6a4309dae5a386be79b8ebd03e09d808f716f2232f9112a1"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1181,18 +1169,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf",
     "twitter": null,
     "event": {
-      "id": 4188,
-      "start": "2026-12-11T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/4188",
-      "location": "Café Beethoven, Ackerstraße 106, 40223 Düsseldorf",
+      "id": 3755,
+      "start": "2026-12-23T18:00:00.000000Z",
+      "title": "",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
+      "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Freitags Meetup: Pommes, Bier, Bitcoin",
-      "link": null,
-      "links": [],
+      "description": "Lockeres Meetup - Bitcoin only. Jeder ist willkommen der sich für Technik, Ökonomie oder sonstige Themen rund um Bitcoin interessiert. Neulinge sind ebenfalls willkommen. Voraussetzung: Gute Stimmung und Spass.\n\n\n(Keine Finanzberatung, keine Politik, keine Shitcoins)",
+      "link": "https://t.me/einundzwanzig_duesseldorf",
+      "links": [
+        {
+          "url": "https://t.me/einundzwanzig_duesseldorf",
+          "label": null
+        }
+      ],
       "attendees": null,
       "might_attendees": null,
       "nostr_attendees": null,
@@ -1865,16 +1858,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4114,
-      "start": "2026-12-11T18:00:00.000000Z",
+      "id": 4048,
+      "start": "2026-12-12T17:30:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4114",
-      "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4048",
+      "location": "Bitcoin metropole, Rathausstraße 2, Kempten 87435",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Einundzwanzig Meetup mit Vortrag: Bitcoin für Familien.\n\nUnser monatliches 21 Meetup in der Bitcoin Metropole, diesmal mit einem besonderen Thema. Michael Wolf von Bitcoinlighthouse spricht über „Bitcoin für Familien – Gemeinsam halten, sicher verwahren“.\n\nWie sichert man Bitcoin so, dass die Familie im Ernstfall darauf zugreifen kann? Wie spricht man mit Partner und Kindern darüber? Michael zeigt einfache, praktische Wege, ohne Fachchinesisch.\n\nDanach Fragen, Austausch und gemütliches Beisammensein mit der Community. Familien sind herzlich willkommen!",
+      "description": "Startgeld 5 € (Euro oder sats), der ganze Pot geht an die Gewinner.\nQuizabend in der Bitcoin Metropole. Startgeld 5 € (Euro oder sats), der ganze Pot geht an die Gewinner. Einzeln gespielt, keine Teams",
       "link": "https://bitcoinmetropole.com/",
       "links": [
         {
@@ -1886,7 +1879,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "f47cbf650cdd0217c4950ba471661dfa0f6914845a15c9bdaa5a3ec852eb7b42"
+      "nostr_note": "391121a983c55bbf5e3ea4784ddfcc53337f21ecfc81d9d3e0e7ea0d1a3e361f"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3340,11 +3333,11 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-suedniedersachsen",
     "twitter": null,
     "event": {
-      "id": 3871,
-      "start": "2026-12-11T17:30:00.000000Z",
+      "id": 3872,
+      "start": "2027-01-08T16:00:00.000000Z",
       "title": "Bitcoin verstehen. Wissen teilen. Menschen treffen.",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-suedniedersachsen/event/3871",
-      "location": "Restaurant Madras in Göttingen",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-suedniedersachsen/event/3872",
+      "location": "Dinx Diner",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
@@ -3356,7 +3349,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "9cd9d56e715df587c81821b322557fa85b067446415fbc497fc0afb89ec02f85"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5080,28 +5073,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno",
     "twitter": null,
     "event": {
-      "id": 3907,
-      "start": "2026-12-11T13:30:00.000000Z",
-      "title": "Vánoční Ježkův jam",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3907",
-      "location": null,
-      "osm_name": "Ježek bez klece",
-      "osm_type": "node",
-      "osm_id": 14213098116,
-      "osm_address": "Ježek bez klece, 6a, Lidická, Zábrdovice, Brno-střed, Brno, okres Brno-město, Jihomoravský kraj, 602 00, Česko",
-      "description": "Srdečně vás zveme na náš tradiční Ježkův jam. Těšit se můžete na:\n\n- báječné občerstvení\n- deskovky\n- hudební vystoupení\n- společné povídání a zpívání\n- Urzovu besedu na téma hierarchie\n\nJežek obvykle není přístupný veřejnosti, ani nemá veřejné dny otevřených dveří jako jiné školy. Jam je tedy nejjednodušší příležitost jak se do této svobodné školy podívat.",
-      "link": "https://www.facebook.com/events/1500634838687248",
-      "links": [
-        {
-          "url": "https://www.facebook.com/events/1500634838687248",
-          "label": "Facebook událost"
-        }
-      ],
+      "id": 3738,
+      "start": "2026-12-28T17:00:00.000000Z",
+      "title": "Bitcoin Beer",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3738",
+      "location": "TBA",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Pravidelný hospodský sraz - Bitcoin Beer / Dinner. Bez přednášek, jen sraz, poradna, ale hlavně tam, kde jde platit Bitcoinem..",
+      "link": null,
+      "links": [],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "ccb10ee5dc673ae7ecd879334064c5aec3867c48fe5d1d6f6d41cd618c91ace1"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
