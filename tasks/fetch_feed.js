@@ -1,5 +1,5 @@
 const { replacements, slugify, stripHTML, participantsWithAliases, participantToId, assetUrl, write, writeJSON } = require('../helpers')
-const { masterFeedUrl, publicFeedUrl, nodeId, title: podcastName } = require('../content/meta.json')
+const { masterFeedUrl, publicFeedUrl, nodeId, title: podcastName, podcastGuid, npub } = require('../content/meta.json')
 const participantsRaw = require('../content/participants.json')
 const request = require('sync-request')
 const { XMLParser } = require('fast-xml-parser')
@@ -95,7 +95,7 @@ const parseEpisode = e => {
       'xmlns:anchor="https://anchor.fm/xmlns"',
       'xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0"'
     )
-    .replace('<channel>', '<channel><podcast:value></podcast:value>')
+    .replace('<channel>', `<channel><podcast:guid>${podcastGuid}</podcast:guid><podcast:txt purpose="nostr">${npub.einundzwanzig}</podcast:txt><podcast:value></podcast:value><podcast:podroll></podcast:podroll>`)
 
   const feed = parser.parse(xml)
   const episodes = []
@@ -124,6 +124,25 @@ const parseEpisode = e => {
         address: nodeId
       }
     }]
+  }
+
+  feed.rss.channel['podcast:podroll'] = {
+    'podcast:remoteItem': [
+      {
+        __attr: {
+          feedGuid: 'e8df0b13-47de-544a-99b7-ec7cbd960a16',
+          feedUrl: 'https://serve.podhome.fm/rss/e8df0b13-47de-544a-99b7-ec7cbd960a16',
+          title: 'Nodesignal'
+        }
+      },
+      {
+        __attr: {
+          feedGuid: 'bfc3a714-d102-5cc1-b0fe-f35b0b6c6a6e',
+          feedUrl: 'https://www.allesokai.de/podcast/rss/',
+          title: 'Alles OkAI'
+        }
+      }
+    ]
   }
 
   // episodes
