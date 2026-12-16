@@ -99,7 +99,25 @@
     "city": "Aschaffenburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/aschaffenburg",
     "twitter": "21Aschaffenburg",
-    "event": null,
+    "event": {
+      "id": 4204,
+      "start": "2026-12-21T17:30:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/aschaffenburg/event/4204",
+      "location": "Aschaffenburg Hotel Wilder Mann",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Bitcoin Meetup",
+      "link": null,
+      "links": [],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": "7c43dfd9c7c020b143aaedcae82b6dfcd2961b16fb355936882a60e98511138e"
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -790,12 +808,12 @@
       "start": "2026-12-18T18:00:00.000000Z",
       "title": null,
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-augsburg/event/3031",
-      "location": "Augsburg",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Meetup immer am 3. Freitag im Monat. Wechselnde Örtlichkeiten bitte aus Telegram entnehmen",
+      "location": "Im Annahof 4, 86150 Augsburg",
+      "osm_name": "ANNA Café",
+      "osm_type": "node",
+      "osm_id": 671885443,
+      "osm_address": "ANNA Café, 4, Im Annahof, Innenstadt, St. Ulrich-Dom, Innenstadt, Augsburg, Bayern, 86150, Deutschland",
+      "description": "Treffpunk Annahöfe, dann gehts weiter zum Christkindlmarkt.",
       "link": "https://t.me/Einundzwanzig_Augsburg",
       "links": [
         {
@@ -1853,16 +1871,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten",
     "twitter": "MountBitcoin21",
     "event": {
-      "id": 4115,
-      "start": "2026-12-15T17:30:00.000000Z",
+      "id": 4108,
+      "start": "2027-01-16T10:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4115",
-      "location": "Bitcoin Metropole, Rathausstraße 2, 87435 Kempten",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-kempten/event/4108",
+      "location": "Bitcoin metropole, Rathausstraße 2, Kempten 87435",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bull Bitcoin zu Gast in der Bitcoin Metropole.\n\nUhrzeit folgt!!!! Telegram/Signal <—-\n\nBull Bitcoin ist eine reine Bitcoin-Plattform, bei der du Bitcoin direkt in deine eigene Wallet kaufen kannst, ganz im Sinne von Self-Custody. An diesem Abend stellt sich Bull Bitcoin persönlich vor und zeigt, wie das funktioniert.\n\nWas steckt hinter Bull Bitcoin? Wie kaufst du Bitcoin, ohne ihn auf einer Börse liegen zu lassen? Und was bedeutet „Not your keys, not your coins“ im Alltag?\n\nDanach ist Zeit für deine Fragen und den Austausch mit der Community.",
+      "description": "Kaffee mit Bitcoin bezahlen – und zwar an deiner eigenen Maschine.\n\nIn diesem Workshop bauen wir gemeinsam eine Tassimo-Kaffeemaschine so um, dass sie Sats über Lightning annimmt. Du lernst Schritt für Schritt, wie LNbits und Lightning-Zahlungen funktionieren, und verstehst, wie aus einem Alltagsgerät ein echter Bitcoin-Automat wird.\n\nAm Ende nimmst du deine umgebaute Maschine mit nach Hause.\n\nPraktisch, verständlich und ohne Vorkenntnisse. Nur wenige Plätze, damit jeder selbst mitbauen kann.",
       "link": "https://bitcoinmetropole.com/",
       "links": [
         {
@@ -1870,11 +1888,11 @@
           "label": null
         }
       ],
-      "attendees": 2,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "df15d624c0e15c0b2684176fd4c0b417285fdeb1647dbeb5c86b6f6501c977f7"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2923,12 +2941,12 @@
       "start": "2026-12-18T17:30:00.000000Z",
       "title": null,
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-rothenburg-ob-der-tauber/event/2795",
-      "location": "wird in Telegram Gruppe bekannt gegeben",
+      "location": "Eiscafé-Pizzeria Italia, Herrngasse 8, 91541 Rothenburg ob der Tauber",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Wir treffen uns jeden 3. Freitag im Monat, 18:30 Uhr. Treffpunkt in unserer Telegram Gruppe zeitnah bekannt gegeben.",
+      "description": "Wir treffen uns zum einundzwanzig Bitcoin-Meetup in Rothenburg ob der Tauber.\n\n📅 18.12.2026, 18:30 Uhr\n📍 Eiscafé-Pizzeria Italia, Herrngasse 8, Rothenburg ob der Tauber",
       "link": "https://t.me/+as2wcVLDYvk2Zjky",
       "links": [
         {
@@ -2936,7 +2954,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -5237,16 +5255,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha",
     "twitter": null,
     "event": {
-      "id": 4023,
-      "start": "2026-12-15T17:00:00.000000Z",
-      "title": "Pokec o Svobodě v Liberty Loftu",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4023",
-      "location": "LibertyLoft, Papírenská 120/12, 160 00 Praha 6-Bubeneč, Česko",
+      "id": 4186,
+      "start": "2026-12-18T14:00:00.000000Z",
+      "title": "Liberland Christmas Gala",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4186",
+      "location": "místo upřesníme",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
+      "description": "https://christmas.ll.land/",
       "link": "https://pokecosvobode.cz/",
       "links": [
         {
@@ -5258,7 +5276,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "e73e329f9684bf73fcf47406d757c7c35dd482ac8df64628f02ca04f639e7692"
+      "nostr_note": "32dbfdb82303f927ac50ee3fb1ec13299fbe91fd058ac2a5e5c76175e1d41181"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5646,10 +5664,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama",
     "twitter": null,
     "event": {
-      "id": 3402,
-      "start": "2026-12-15T09:00:00.000000Z",
+      "id": 3403,
+      "start": "2026-12-22T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3402",
+      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3403",
       "location": "Boquete, Panama",
       "osm_name": null,
       "osm_type": null,
@@ -5667,7 +5685,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "e59c0701b94683fb0c83dfb38e3c849f537bf01a36b01c844b5ad6e2d3b32d35"
+      "nostr_note": "626d20748c3d88b2f6a3da63411961480bd44b02d899d2622e46d04aced56a20"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
