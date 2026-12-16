@@ -2,16 +2,22 @@
 <?xml-stylesheet type="text/xsl" href="/xslsheet.xml"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters">
   <channel>
+    <podcast:guid>78864041-c04f-54dd-be02-101530b0c4e0</podcast:guid>
+    <podcast:txt purpose="nostr">npub1qv02xpsc3lhxxx5x7xswf88w3u7kykft9ea7t78tz7ywxf7mxs9qrxujnc</podcast:txt>
     <podcast:value type="lightning" method="keysend">
       <podcast:valueRecipient name="Einundzwanzig" type="node" split="100" address="03a09f56bba3d2c200cc55eda2f1f069564a97c1fb74345e1560e2868a8ab3d7d0"></podcast:valueRecipient>
     </podcast:value>
+    <podcast:podroll>
+      <podcast:remoteItem feedGuid="e8df0b13-47de-544a-99b7-ec7cbd960a16" feedUrl="https://serve.podhome.fm/rss/e8df0b13-47de-544a-99b7-ec7cbd960a16" title="Nodesignal"></podcast:remoteItem>
+      <podcast:remoteItem feedGuid="bfc3a714-d102-5cc1-b0fe-f35b0b6c6a6e" feedUrl="https://www.allesokai.de/podcast/rss/" title="Alles OkAI"></podcast:remoteItem>
+    </podcast:podroll>
     <title><![CDATA[Einundzwanzig, der Bitcoin Podcast]]></title>
     <description><![CDATA[Toximalistisches Infotainment für bullishe Bitcoiner! 
 
 Einmal die Woche sitzen wir zusammen und besprechen die aktuellen Geschehnisse in Bitcoin und der Welt. Die News der Woche, zusätzlich Interviews und die besten Artikel als Lesestunde. Außerdem erfährst du in "Der Weg" wie andere Leute zu Bitcoin gekommen sind.]]></description>
     <link>https://einundzwanzig.space/</link>
     <generator>Anchor Podcasts</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 04:06:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:54:39 GMT</lastBuildDate>
     <atom:link href="https://einundzwanzig.space/feed-page-13.xml" rel="self" type="application/rss+xml"></atom:link>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"></atom:link>
     <atom:link href="https://einundzwanzig.space/feed-page-12.xml" rel="prev" type="application/rss+xml"></atom:link>
