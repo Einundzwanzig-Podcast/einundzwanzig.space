@@ -1430,30 +1430,7 @@
     "city": "Fulda",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-fulda",
     "twitter": "einundzwanzigFD",
-    "event": {
-      "id": 4016,
-      "start": "2026-12-16T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-fulda/event/4016",
-      "location": "Lindenhof Keulos",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Gemütliches Beisammensein in lockerer Runde. Mittwoch ist Schnitzeltag 😃 Alle sind herzlich willkommen!",
-      "link": "https://keulos.beepworld.de/",
-      "links": [
-        {
-          "url": "https://keulos.beepworld.de/",
-          "label": null
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "9fc8664b5d30482f13cc8f34e6cdf3fc03f7eb31abca57f0f5039ca8ab846206"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -4433,25 +4410,7 @@
     "city": "Innsbruck",
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-tirol",
     "twitter": "Einundzwanzig_I",
-    "event": {
-      "id": 4092,
-      "start": "2026-12-16T16:30:00.000000Z",
-      "title": "54. Bitcoin-Stammtisch: Glühwein am Christkindlmarkt",
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-tirol/event/4092",
-      "location": "Zuerst Christkindlmarkt, dann Ghf Bierstindl Clubraum",
-      "osm_name": "Wiltener Platzl",
-      "osm_type": "way",
-      "osm_id": 105563068,
-      "osm_address": "Wiltener Platzl, Wilten, Innsbruck, Tirol, Österreich",
-      "description": "Weihnachtlicher Bitcoin-Stammtisch! 🎄⚡ \n17:30 Uhr: Glühwein beim Christkindlmarkt am Wiltener Platzl \n19:30 Uhr: Bitcoin-Stammtisch im Ghf Bierstindl Clubraum Komm vorbei zum gemütlichen Jahresausklang mit der Bitcoin Tirol Community!",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "6b48005293ceb4653566a5a7e9c2ac8da0eb7c5b61cacbd97bb067871bc125b2"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
