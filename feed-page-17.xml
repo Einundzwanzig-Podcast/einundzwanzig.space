@@ -17,7 +17,7 @@
 Einmal die Woche sitzen wir zusammen und besprechen die aktuellen Geschehnisse in Bitcoin und der Welt. Die News der Woche, zusätzlich Interviews und die besten Artikel als Lesestunde. Außerdem erfährst du in "Der Weg" wie andere Leute zu Bitcoin gekommen sind.]]></description>
     <link>https://einundzwanzig.space/</link>
     <generator>Anchor Podcasts</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 04:06:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:16:19 GMT</lastBuildDate>
     <atom:link href="https://einundzwanzig.space/feed-page-17.xml" rel="self" type="application/rss+xml"></atom:link>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"></atom:link>
     <atom:link href="https://einundzwanzig.space/feed-page-16.xml" rel="prev" type="application/rss+xml"></atom:link>
@@ -36,6 +36,24 @@ Einmal die Woche sitzen wir zusammen und besprechen die aktuellen Geschehnisse i
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"></itunes:category>
     <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/2173598/2173598-1602858626067-eff3149ca679a.jpg"></itunes:image>
+    <item>
+      <title><![CDATA[Interview #88 - Jesse & Bitcoin Ekasi]]></title>
+      <description><![CDATA[Shownotes: https://einundzwanzig.space/podcast/interview-88-jesse-bitcoin-ekasi]]></description>
+      <link>https://einundzwanzig.space/podcast/interview-88-jesse-bitcoin-ekasi</link>
+      <guid isPermaLink="false">2f0724bc-fef2-4560-af86-bcdaf9073fec</guid>
+      <dc:creator><![CDATA[Einundzwanzig]]></dc:creator>
+      <pubDate>Sat, 28 Jan 2023 06:30:06 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d8d3c38/podcast/play/63983824/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-24%2F2b8d013e-907b-0deb-099d-57310920e623.mp3" length="168198720" type="audio/mpeg"></enclosure>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:10:04</itunes:duration>
+      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2173598/2173598-1674595349270-22a294a05a241.jpg"></itunes:image>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:episode display="Interview #88">88</podcast:episode>
+      <podcast:value type="lightning" method="keysend">
+        <podcast:valueRecipient name="Tanksen" address="03d07c6075d640e680d54bd5201df087bc1fc56cbc084ab3aed54c3d96a486a919" type="node" split="100"></podcast:valueRecipient>
+      </podcast:value>
+      <podcast:person img="https://einundzwanzig.space/img/participants/tanksen-771451f937fe048e58de1c9269553afb.jpg" href="https://njump.me/npub1umpg95dp5x7uwf2trd5n9hejc5t29al3qdk3nxehh8snz2dr4unqcjw9r5">Tanksen</podcast:person>
+    </item>
     <item>
       <title><![CDATA[Interview #87 - Galoy und Bitcoin in El Salvador mit Kemal]]></title>
       <description><![CDATA[Shownotes: https://einundzwanzig.space/podcast/interview-87-galoy-und-bitcoin-in-el-salvador-mit-kemal]]></description>
@@ -453,33 +471,6 @@ Einmal die Woche sitzen wir zusammen und besprechen die aktuellen Geschehnisse i
       <podcast:person img="https://einundzwanzig.space/img/participants/ole-87dfe53dabe684ab1f06590ff7152163.jpg" href="https://medium.com/@dercheapi">Ole</podcast:person>
       <podcast:person img="https://einundzwanzig.space/img/participants/joko-1a96f974a59b3e65af1936dd6eadcd30.png" href="https://btc21.de">Joko</podcast:person>
       <podcast:person img="https://einundzwanzig.space/img/participants/fab-4078ecb99abf1e74f5f3d484ca319499.jpg" href="http://fabthefox.com">Fab</podcast:person>
-    </item>
-    <item>
-      <title><![CDATA[#157 - You'll listen to Einundzwanzig and you'll be happy]]></title>
-      <description><![CDATA[Shownotes: https://einundzwanzig.space/podcast/news-157-youll-listen-to-einundzwanzig-and-youll-be-happy]]></description>
-      <link>https://einundzwanzig.space/podcast/news-157-youll-listen-to-einundzwanzig-and-youll-be-happy</link>
-      <guid isPermaLink="false">81e8a64c-4517-4e5b-a158-e178f342a51d</guid>
-      <dc:creator><![CDATA[Einundzwanzig]]></dc:creator>
-      <pubDate>Wed, 02 Nov 2022 21:48:40 GMT</pubDate>
-      <enclosure url="https://anchor.fm/s/d8d3c38/podcast/play/59986233/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-3%2F7373ceec-c3ec-b30d-5663-991f385adb65.mp3" length="41657517" type="audio/mpeg"></enclosure>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>01:36:01</itunes:duration>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/2173598/2173598-1602858626067-eff3149ca679a.jpg"></itunes:image>
-      <itunes:episode>154</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:episode display="News #157">157</podcast:episode>
-      <podcast:value type="lightning" method="lnaddress">
-        <podcast:valueRecipient name="Lassmiranda" address="02926b19109c70bc8dafa980fd65a1bff673d3a52603b816aa80d27f7961dfa945" customKey="696969" customValue="9" type="node" split="20"></podcast:valueRecipient>
-        <podcast:valueRecipient name="Dennis" address="v4v@d11n.net" type="lnaddress" split="20"></podcast:valueRecipient>
-        <podcast:valueRecipient name="Loddi" address="030a58b8653d32b99200a2334cfe913e51dc7d155aa0116c176657a4f1722677a3" customKey="696969" customValue="34PPUPz9Cs23eZ5XY5Hi" type="node" split="20"></podcast:valueRecipient>
-        <podcast:valueRecipient name="Quillie" address="02324936a19ff162f5a5809db9e4d26037f21ff5b076728b9ba483ea21f8ec5d15" type="node" split="20"></podcast:valueRecipient>
-        <podcast:valueRecipient name="zerofeerouting" address="038fe1bd966b5cb0545963490c631eaa1924e2c4c0ea4e7dcb5d4582a1e7f2f1a5" type="node" split="20"></podcast:valueRecipient>
-      </podcast:value>
-      <podcast:person img="https://einundzwanzig.space/img/participants/lassmiranda-2f58c8fa042324d9e5937b7cedc44158.jpg" href="https://njump.me/npub1pzptxv5nwqnr8mvz88ll6sq3hwq2c3yv439pr9puguzvwn5qz8jsj3ax2p">Lassmiranda</podcast:person>
-      <podcast:person img="https://einundzwanzig.space/img/participants/dennis-81c62e50422b680306fb23d30b139719.jpg" href="https://d11n.net">Dennis</podcast:person>
-      <podcast:person img="https://einundzwanzig.space/img/participants/loddi-cdd4b3e94b651c19acf10a721bed5b36.jpg" href="https://open.spotify.com/show/3W7s0euoJl6Z6CD4wf45b9">Loddi</podcast:person>
-      <podcast:person img="https://einundzwanzig.space/img/participants/quillie-3ef54a72c7c03c06213c2bda00b7ff42.jpg" href="https://njump.me/npub1dskk3wspds53g9larr48cp4hxlkpg0ma2mtclh2y5key3pr9yhkqjvjuc2">Quillie</podcast:person>
-      <podcast:person img="https://einundzwanzig.space/img/participants/zerofeerouting-32d121d24df4084f7735a9aac2cd2c1b.jpg" href="https://njump.me/npub1mc6arvz2ll8m26f75wj4d2w89ygq229t8h7m6cpfu0lqqa4l5hasp49pnw">zerofeerouting</podcast:person>
     </item>
   </channel>
 </rss>
