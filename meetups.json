@@ -1,5 +1,38 @@
 [
   {
+    "name": "21 Dortmund",
+    "latLng": [
+      51.5142273,
+      7.4652789
+    ],
+    "url": "https://t.me/Dortmund_Einundzwanzig_Bitcoin",
+    "city": "Dortmund",
+    "portalUrl": "https://portal.einundzwanzig.space/de/meetup/21dortmund",
+    "twitter": null,
+    "event": {
+      "id": 4207,
+      "start": "2027-01-04T18:00:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/21dortmund/event/4207",
+      "location": "Tisch hinten im Café Extrablatt.",
+      "osm_name": "Cafe Extrablatt",
+      "osm_type": "node",
+      "osm_id": 2990793180,
+      "osm_address": "Cafe Extrablatt, 9-11, Kleppingstraße, Mitte, Innenstadt West, Dortmund, Nordrhein-Westfalen, 44135, Deutschland",
+      "description": "Willkommen beim Einundzwanzig Meetup Dortmund! Wir treffen uns jeden ersten Montag im Monat um 19 Uhr Im Café Extrablatt (Ausnahmen möglich). Mit meist zwischen 5 bis über 20 Leuten tauschen wir uns in schöner Location über Bitcoin und das Leben aus. Egal ob du neu oder erfahren im Bitcoin Space bist, jeder ist willkommen. Für weitere Infos gerne in der Telegramgruppe vorbeischauen.",
+      "link": null,
+      "links": [],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
+    "style": {
+      "fill": "var(--color-neutral-50)"
+    }
+  },
+  {
     "name": "21 Elsenburg @ Kaub am Rhein",
     "latLng": [
       50.084476,
@@ -178,20 +211,20 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin",
     "twitter": null,
     "event": {
-      "id": 2639,
-      "start": "2026-12-16T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin/event/2639",
-      "location": "Café Holzmarktperle",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Bitcoin am Holzmarkt (Holzmarktstraße 25, 10243 Berlin). Stammtisch an jedem 3. Mittwoch im Monat.",
-      "link": "https://www.meetup.com/bitcoin-lab-berlin/",
+      "id": 4162,
+      "start": "2027-01-07T18:00:00.000000Z",
+      "title": "Berliner Bitcoin Stammtisch",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-berlin/event/4162",
+      "location": "Torstr. 199, 10115 Berlin",
+      "osm_name": "Friedel Richter",
+      "osm_type": "node",
+      "osm_id": 3734954314,
+      "osm_address": "Friedel Richter, 199, Torstraße, Oranienburger Vorstadt, Mitte, Berlin, 10115, Deutschland",
+      "description": "Berliner Bitcoin Stammtisch - das Original seit 2011. Jeden 1. Donnerstag im Monat.",
+      "link": "https://www.meetup.com/de-DE/bitcoin-lab-berlin/events/",
       "links": [
         {
-          "url": "https://www.meetup.com/bitcoin-lab-berlin/",
+          "url": "https://www.meetup.com/de-DE/bitcoin-lab-berlin/events/",
           "label": null
         }
       ],
@@ -199,7 +232,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "2238d21da3b98e99de48c90139a1866a7ea896ecefe43f20201f8b4c683cfe4e"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -397,10 +430,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-meetup-schwerin-einundzwanzig",
     "twitter": "EinundzwanzigSN",
     "event": {
-      "id": 3880,
-      "start": "2026-12-16T18:00:00.000000Z",
+      "id": 3881,
+      "start": "2027-01-20T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-meetup-schwerin-einundzwanzig/event/3880",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-meetup-schwerin-einundzwanzig/event/3881",
       "location": "Regelmäßig treffen wir uns an jedem 3. Mittwoch im Monat in der Unity-Bar, um 19 Uhr. Diese befindet sich in der Arsenalstraße 36 und trägt den passenden Namen \"Rumbar Unity\".",
       "osm_name": "Rumbar",
       "osm_type": "node",
@@ -418,7 +451,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "241d67e8edbef8e99482d6affa660c0453ad19806bf18c66901448aeb29be650"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -1207,7 +1240,7 @@
     "event": {
       "id": 3755,
       "start": "2026-12-23T18:00:00.000000Z",
-      "title": "",
+      "title": null,
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
       "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
       "osm_name": null,
@@ -1226,7 +1259,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": ""
+      "nostr_note": "313b94afa16726351d731f55e14df4ad7ef34bc4e5d62f07ee18353ba9b31aa1"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1430,7 +1463,30 @@
     "city": "Fulda",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-fulda",
     "twitter": "einundzwanzigFD",
-    "event": null,
+    "event": {
+      "id": 4206,
+      "start": "2027-01-13T17:30:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-fulda/event/4206",
+      "location": "Lindenhof Keulos",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Gemütliches Beisammensein bei gut bürgerlichem Essen und leckerem Bier! Jeder ist willkommen!",
+      "link": "https://keulos.beepworld.de/",
+      "links": [
+        {
+          "url": "https://keulos.beepworld.de/",
+          "label": null
+        }
+      ],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -5026,11 +5082,11 @@
       "start": "2026-12-28T17:00:00.000000Z",
       "title": "Bitcoin Beer",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3738",
-      "location": "TBA",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
+      "location": null,
+      "osm_name": "Kafe Smečka",
+      "osm_type": "node",
+      "osm_id": 14449325128,
+      "osm_address": "Kafe Smečka, 645/6, Dvořákova, Brno-město, Brno-střed, Brno, okres Brno-město, Jihomoravský kraj, 602 00, Česko",
       "description": "Pravidelný hospodský sraz - Bitcoin Beer / Dinner. Bez přednášek, jen sraz, poradna, ale hlavně tam, kde jde platit Bitcoinem..",
       "link": null,
       "links": [],
@@ -5330,10 +5386,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 3795,
-      "start": "2026-12-16T18:30:00.000000Z",
+      "id": 3796,
+      "start": "2026-12-23T18:30:00.000000Z",
       "title": "Bitcoin Poker Therapy",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3795",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3796",
       "location": "online hra (anywhere) - [iOs | Android | Windows]",
       "osm_name": null,
       "osm_type": null,
@@ -5351,7 +5407,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "ab61e9ee5077316abbcf2788de1548432063b3b68a3c74df0eb5e815de84ca6d"
+      "nostr_note": "bfd7e0234b50818219d0285ae04701618677ff333ea22442394bed38a0120bf2"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
