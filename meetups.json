@@ -837,16 +837,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-augsburg",
     "twitter": null,
     "event": {
-      "id": 3031,
-      "start": "2026-12-18T18:00:00.000000Z",
+      "id": 3032,
+      "start": "2027-01-15T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-augsburg/event/3031",
-      "location": "Im Annahof 4, 86150 Augsburg",
-      "osm_name": "ANNA Café",
-      "osm_type": "node",
-      "osm_id": 671885443,
-      "osm_address": "ANNA Café, 4, Im Annahof, Innenstadt, St. Ulrich-Dom, Innenstadt, Augsburg, Bayern, 86150, Deutschland",
-      "description": "Treffpunk Annahöfe, dann gehts weiter zum Christkindlmarkt.",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-augsburg/event/3032",
+      "location": "Augsburg",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Meetup immer am 3. Freitag im Monat. Wechselnde Örtlichkeiten bitte aus Telegram entnehmen",
       "link": "https://t.me/Einundzwanzig_Augsburg",
       "links": [
         {
@@ -854,11 +854,11 @@
           "label": null
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "1a4e2e1f61b516c09c66ed5820a4a71ecf001e98559f4aaea132332f3c1db68e"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1701,30 +1701,7 @@
     "city": "Hildesheim",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hildesheim",
     "twitter": null,
-    "event": {
-      "id": 3154,
-      "start": "2026-12-18T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hildesheim/event/3154",
-      "location": "Restaurant Gleich am Phönixgelände",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Für alle Bitcoin-Interessierten",
-      "link": "https://t.me/EinundzwanzigHildesheim",
-      "links": [
-        {
-          "url": "https://t.me/EinundzwanzigHildesheim",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "3a7f5ba214bc3a8e015d4838c546c03aa5565b5cdaeba109ee6136b7446437c8"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -2188,28 +2165,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-mannheim",
     "twitter": "EinundzwanzigMA",
     "event": {
-      "id": 3892,
-      "start": "2026-12-18T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-mannheim/event/3892",
+      "id": 4001,
+      "start": "2027-01-15T18:00:00.000000Z",
+      "title": "",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-mannheim/event/4001",
       "location": "wechselnde Locations",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
       "description": "Wir treffen uns jeden 3. Freitag im Monat um 19 Uhr in wechselnden Locations, über die wir per Telegram und Signal mitteilen.",
-      "link": "https://t.me/Einundzwanzig_MANNHEIM",
-      "links": [
-        {
-          "url": "https://t.me/Einundzwanzig_MANNHEIM",
-          "label": null
-        }
-      ],
-      "attendees": 1,
+      "link": null,
+      "links": [],
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "7083480d2f64ba6ee06fcd74fe29b433f546566378015f16cf9a383e92dce1a1"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2476,25 +2448,7 @@
     "city": "Ostwestfalen-Lippe",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-owl",
     "twitter": "einundzwanzigOW",
-    "event": {
-      "id": 3660,
-      "start": "2026-12-18T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-owl/event/3660",
-      "location": "Bielefeld, Weihnachtsmarkt und Restaurant",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Das Weihnachtsmeetup OWL 🎅\nAustausch und Get-together zu Bitcoin und freiheitlichen Themen.\n\nGenaue Treffpunkte und Orte werden in den einschlägigen Gruppen kurzfristig bekanntgegeben.",
-      "link": null,
-      "links": [],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "80e5a119927d7adf8fb1dbb128b0560ee62ca02e7e817d37a79c6ce9e92aa34c"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -2934,28 +2888,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-rothenburg-ob-der-tauber",
     "twitter": null,
     "event": {
-      "id": 2795,
-      "start": "2026-12-18T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-rothenburg-ob-der-tauber/event/2795",
-      "location": "Eiscafé-Pizzeria Italia, Herrngasse 8, 91541 Rothenburg ob der Tauber",
+      "id": 4192,
+      "start": "2027-01-15T17:30:00.000000Z",
+      "title": "Einundzwanzig Rothenburg ob der Tauber",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-rothenburg-ob-der-tauber/event/4192",
+      "location": "wird in Telegram Gruppe bekannt gegeben",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Wir treffen uns zum einundzwanzig Bitcoin-Meetup in Rothenburg ob der Tauber.\n\n📅 18.12.2026, 18:30 Uhr\n📍 Eiscafé-Pizzeria Italia, Herrngasse 8, Rothenburg ob der Tauber",
+      "description": "Wir treffen uns jeden 3. Freitag im Monat, 18:30 Uhr. Treffpunkt in unserer Telegram Gruppe zeitnah bekannt gegeben.",
       "link": "https://t.me/+as2wcVLDYvk2Zjky",
       "links": [
         {
           "url": "https://t.me/+as2wcVLDYvk2Zjky",
-          "label": null
+          "label": "Telegram"
         }
       ],
-      "attendees": 1,
+      "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "db917c78724d3473e46a78175183608edf51a84e49904bb494cda702f63b77d9"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3841,30 +3795,7 @@
     "city": "Würzburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/wuerzburg",
     "twitter": null,
-    "event": {
-      "id": 4051,
-      "start": "2026-12-18T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/wuerzburg/event/4051",
-      "location": "Blauer Adler",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wir sprechen in einer gemütlichen Runde über Bitcoin, bei Essen und Trinken, wer mag. 😃",
-      "link": "https://maps.app.goo.gl/TvkfNEoraozY1XLf7?g_st=ac",
-      "links": [
-        {
-          "url": "https://maps.app.goo.gl/TvkfNEoraozY1XLf7?g_st=ac",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "5de5773e7d15be85c5fc42edb437c2c737d912d7cb4b695f32a5aa3c11f1ad7a"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5175,16 +5106,16 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha",
     "twitter": null,
     "event": {
-      "id": 4186,
-      "start": "2026-12-18T14:00:00.000000Z",
-      "title": "Liberland Christmas Gala",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4186",
+      "id": 4024,
+      "start": "2026-12-29T18:00:00.000000Z",
+      "title": "Pokec o svobodě",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4024",
       "location": "místo upřesníme",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "https://christmas.ll.land/",
+      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
       "link": "https://pokecosvobode.cz/",
       "links": [
         {
@@ -5196,7 +5127,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "32dbfdb82303f927ac50ee3fb1ec13299fbe91fd058ac2a5e5c76175e1d41181"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
