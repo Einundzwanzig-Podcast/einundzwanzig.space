@@ -498,10 +498,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln",
     "twitter": null,
     "event": {
-      "id": 3584,
-      "start": "2026-12-19T09:00:00.000000Z",
+      "id": 3586,
+      "start": "2027-01-02T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln/event/3584",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln/event/3586",
       "location": "Clarenbachstr 2, 50931 Lindenthal",
       "osm_name": null,
       "osm_type": null,
@@ -519,7 +519,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "5af8e62e27b22e022481ddcc6cc8f9838e2c062f228741927997e33cae962d2f"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -580,30 +580,7 @@
     "city": "Hamburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg",
     "twitter": null,
-    "event": {
-      "id": 2713,
-      "start": "2026-12-19T11:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hamburg/event/2713",
-      "location": "Hamburg Stadtpark am Planetarium",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "BitcoinWalk – ein wöchentliches Samstagstreffen, bei dem Bitcoin-Enthusiasten zu einem Spaziergang in der Natur zusammenkommen und sich an echten Gesprächen beteiligen können.",
-      "link": "https://bitcoinwalk.org/hamburg/",
-      "links": [
-        {
-          "url": "https://bitcoinwalk.org/hamburg/",
-          "label": null
-        }
-      ],
-      "attendees": null,
-      "might_attendees": null,
-      "nostr_attendees": null,
-      "nostr_might_attendees": null,
-      "nostr_note": "4cb062dd78fba8aff1a2a321d8b7373580ea3c901f0fe6a93326378f7197c5e8"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -618,30 +595,7 @@
     "city": "Hannover",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hannover",
     "twitter": null,
-    "event": {
-      "id": 2887,
-      "start": "2026-12-19T11:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoinwalk-hannover/event/2887",
-      "location": "Siehe Gruppe",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Der BitcoinWalk ist ein Spaziergang, der alle zwei Wochen samstags in Hannover stattfindet. Hier treffen sich Bitcoin-Enthusiasten, um sich bei echten Gesprächen auszutauschen.\nDie Spaziergänge sind eine Einladung, den Bildschirm mal beiseitezulegen, sich zu bewegen, neue Menschen aus der Bitcoin-Community kennenzulernen – und, wenn man gerade erst einsteigt, auch etwas über Bitcoin zu lernen.\n\nOrt und Zeit: Siehe Homepage bzw. Telegram Gruppe oder Nostr Chat",
-      "link": "https://bitcoinwalk.org/hannover/",
-      "links": [
-        {
-          "url": "https://bitcoinwalk.org/hannover/",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "4bdacc1fa690bec3785387f8376ac9a7035b46722d842472fbd09c4f71c8446c"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -1347,7 +1301,7 @@
           "label": null
         }
       ],
-      "attendees": 11,
+      "attendees": 13,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1445,7 +1399,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1480,7 +1434,30 @@
     "city": "Gelnhausen",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-gelnhausen",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4220,
+      "start": "2027-01-18T17:30:00.000000Z",
+      "title": "Meetup Gelnhausen",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-gelnhausen/event/4220",
+      "location": "Bistro Donna Isabella, Gründau",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "10. Meetup Gelnhausen\n\nMontag, 18.01.2027\nAb 18:30 Uhr\n\nBistro Donna Isabella\nFrankfurter Str. 7\n63584 Gründau \n\nEinfach vorbei kommen, es ist keine Anmeldung erforderlich. 😃\n\nMeetup Badges können gesammelt werden.",
+      "link": "https://t.me/einundzwanzig_gelnhausen/650",
+      "links": [
+        {
+          "url": "https://t.me/einundzwanzig_gelnhausen/650",
+          "label": "Telegram"
+        }
+      ],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
