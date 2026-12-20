@@ -145,7 +145,7 @@
       "description": "Bitcoin Meetup",
       "link": null,
       "links": [],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1283,30 +1283,7 @@
     "city": "Franken",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-franken",
     "twitter": "einundzwanzigFR",
-    "event": {
-      "id": 2822,
-      "start": "2026-12-19T19:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-franken/event/2822",
-      "location": "Fürth, Cheers Pub & Grill",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Cheeers Pub & Grill\nGustavstraße 36, 90762 Fürth\n\nGemütliches Weihnachts-Meetup 🎄🧑‍🎄 mit Bitcoin \"wichteln\" 🎁",
-      "link": "https://share.google/h3rkpvSGyXDdOrsPy",
-      "links": [
-        {
-          "url": "https://share.google/h3rkpvSGyXDdOrsPy",
-          "label": null
-        }
-      ],
-      "attendees": 13,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "42f95ca3789729a8c6663c8eeb387353022926ea1b62bb6ed8ec574e7ef4fbbd"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1600,25 +1577,7 @@
     "city": "Heilbronn",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-heilbronn",
     "twitter": "EinundzwanzigHN",
-    "event": {
-      "id": 3926,
-      "start": "2026-12-19T16:00:00.000000Z",
-      "title": "Meetup in der Waldgaststätte Jägerhaus",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-heilbronn/event/3926",
-      "location": null,
-      "osm_name": "Waldgaststätte Jägerhaus",
-      "osm_type": "way",
-      "osm_id": 51416933,
-      "osm_address": "Waldgaststätte Jägerhaus, 1, Jägerhaus, Kernstadt, Heilbronn, Baden-Württemberg, 74074, Deutschland",
-      "description": "Monatlicher Stammtisch",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "40791581ef799a15f063015e434ecd0fb70776b55775db0f85bb29d9a2c6e3de"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -1988,25 +1947,7 @@
     "city": "Landau",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-landau",
     "twitter": "einundzwanzigld",
-    "event": {
-      "id": 4104,
-      "start": "2026-12-19T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-landau/event/4104",
-      "location": "Landau Weihnachtsmarkt",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": null,
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "e8c2aef572e23c0b179b9310fdadfba6ae63aab540f58cb5eafd220a8b2f3bd6"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -3487,10 +3428,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-und-libertaere-passau",
     "twitter": null,
     "event": {
-      "id": 3620,
-      "start": "2026-12-19T17:00:00.000000Z",
+      "id": 3621,
+      "start": "2027-01-16T17:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-und-libertaere-passau/event/3620",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-und-libertaere-passau/event/3621",
       "location": "Abwechselnd in Passau oder Schärding - genaueres in der Telegramm Gruppe",
       "osm_name": null,
       "osm_type": null,
@@ -3508,7 +3449,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "d5e26ea3312d790400c3fa61b02191491bb93dd5c790c723184dc241934d8c4a"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4235,23 +4176,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-schaerding",
     "twitter": null,
     "event": {
-      "id": 1762,
-      "start": "2026-12-19T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-schaerding/event/1762",
+      "id": 4126,
+      "start": "2027-01-16T17:00:00.000000Z",
+      "title": "",
+      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-schaerding/event/4126",
       "location": "Passau oder Schärding",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "64. Meetup der Passauer und Schärdinger Plebs - kommt in die Gruppe um den Ort zu erfahren. Wir wechseln immer zwischen den Gaststätten",
+      "description": "65. Meetup der Passauer und Schärdinger Plebs - kommt in die Gruppe um den Ort zu erfahren. Wir wechseln immer zwischen den Gaststätten",
       "link": null,
       "links": [],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "03cafefe000118edc39d17a76e49b675ded7fd7c02c0afe1be651fbfecdf1ccc"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5054,14 +4995,19 @@
       "start": "2026-12-21T16:00:00.000000Z",
       "title": "Plzeň - BTC BEER",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/btc-beer-plzen/event/4053",
-      "location": "no info",
+      "location": "Šenk a restaurace Lékárna",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
       "description": "Neformalni setkani, kde probirame novinky ze sveta bitcoinu. Novacci vitani. Umime anglicky. O miste konani vzdy hlasujeme v signalove skupine.\n\nInformal meetup where we discuss latest news from world of bitcoin. Newcomers welcome. We can comunicate in english. We vote about venue in signal group.",
-      "link": null,
-      "links": [],
+      "link": "https://www.hospodskalekarna.cz/",
+      "links": [
+        {
+          "url": "https://www.hospodskalekarna.cz/",
+          "label": null
+        }
+      ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
