@@ -145,7 +145,7 @@
       "description": "Bitcoin Meetup",
       "link": null,
       "links": [],
-      "attendees": 1,
+      "attendees": 2,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -531,11 +531,34 @@
       50.459821,
       7.766488
     ],
-    "url": "https://t.me/+Fuf31eYpKh1kYTIy",
+    "url": "https://t.me/BitcoinWesterWald",
     "city": "Westerwald",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-westerwald",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4244,
+      "start": "2026-12-21T17:00:00.000000Z",
+      "title": "Einundzwanzig Westerwald Bitcoin Meetup",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-westerwald/event/4244",
+      "location": null,
+      "osm_name": "MAXI Autohof Mogendorf",
+      "osm_type": "way",
+      "osm_id": 714118090,
+      "osm_address": "MAXI Autohof Mogendorf, 3, Im Reimersheck, Mogendorf, Wirges, Westerwaldkreis, Rheinland-Pfalz, 56424, Deutschland",
+      "description": "Bitcoin Meetup alle sind Willkommen",
+      "link": "https://t.me/BitcoinWesterWald",
+      "links": [
+        {
+          "url": "https://t.me/BitcoinWesterWald",
+          "label": "Einundzwanzig Westerwald Telegram"
+        }
+      ],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": "f1b2dee23e6415fec0523d0d459cc24768a69adf90a9e8f69fec2a89d72f72f6"
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -858,7 +881,30 @@
     "city": "Bad Kissingen",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bad-kissingen",
     "twitter": "SunshineFreak",
-    "event": null,
+    "event": {
+      "id": 4245,
+      "start": "2027-01-15T17:21:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-bad-kissingen/event/4245",
+      "location": "Nostos Reiterswiesen Bad Kissingen",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Meetup Bad Kissingen und Umgebung!\nImmer am dritten Freitag des Monats im Nostos Reiterswiesen.\nStart um 18.21 Uhr. \nLockere Atmosphäre, ungezwungen, im seperaten Raum.\nKleine Vorträge, Workshops oder größere Veranstaltung werden hier geplant. \nBesondere Abende, wie Bitcoin PizzaDay, Bitcoin Wanderung zur Heckenwirtschaft, Bitcoin Picknick oder Weihnachtsfeier!\nKomm und sei dabei. \nJeder ist herzlich Willkommen.\nNo Coiner wie Toxic Maxi.\nBringt eure Freunde mit :)\n\nFür andere aktuelle Locations, oder mögliche Termin Verschiebungen, schaut nach dem angepinnten Beitrag in unserer Telegramm Gruppe!",
+      "link": "https://t.me/einundzwanzig_BadKissingen",
+      "links": [
+        {
+          "url": "https://t.me/einundzwanzig_BadKissingen",
+          "label": null
+        }
+      ],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -4991,28 +5037,23 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/btc-beer-plzen",
     "twitter": null,
     "event": {
-      "id": 4053,
-      "start": "2026-12-21T16:00:00.000000Z",
+      "id": 4054,
+      "start": "2027-01-21T16:00:00.000000Z",
       "title": "Plzeň - BTC BEER",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/btc-beer-plzen/event/4053",
-      "location": "Šenk a restaurace Lékárna",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/btc-beer-plzen/event/4054",
+      "location": "no info",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
       "description": "Neformalni setkani, kde probirame novinky ze sveta bitcoinu. Novacci vitani. Umime anglicky. O miste konani vzdy hlasujeme v signalove skupine.\n\nInformal meetup where we discuss latest news from world of bitcoin. Newcomers welcome. We can comunicate in english. We vote about venue in signal group.",
-      "link": "https://www.hospodskalekarna.cz/",
-      "links": [
-        {
-          "url": "https://www.hospodskalekarna.cz/",
-          "label": null
-        }
-      ],
+      "link": null,
+      "links": [],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "efd9b82c90d250154bfa92fd09b41cacbcf6e3ed094ec35defcc0acd225fe1c2"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
