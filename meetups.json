@@ -132,25 +132,7 @@
     "city": "Aschaffenburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/aschaffenburg",
     "twitter": "21Aschaffenburg",
-    "event": {
-      "id": 4204,
-      "start": "2026-12-21T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/aschaffenburg/event/4204",
-      "location": "Aschaffenburg Hotel Wilder Mann",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Bitcoin Meetup",
-      "link": null,
-      "links": [],
-      "attendees": 2,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "7c43dfd9c7c020b143aaedcae82b6dfcd2961b16fb355936882a60e98511138e"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -301,30 +283,7 @@
     "city": "Dresden",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden",
     "twitter": null,
-    "event": {
-      "id": 4144,
-      "start": "2026-12-21T18:00:00.000000Z",
-      "title": "Bitcoin Stammtisch Dresden",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden/event/4144",
-      "location": "Fährgarten Jhannstadt",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Aufgrund der häufgen Familientreffen zum regulären Termin mal ein paar Tage eher…\nAustausch rund um Bitcoin mit netten Menschen bei Speis und Trank",
-      "link": "https://bitcoin-dresden.de/",
-      "links": [
-        {
-          "url": "https://bitcoin-dresden.de/",
-          "label": "Website"
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "332677edf7ab3e6fcf77b1bdc84ee36d93342054c7304b30c6093233ff3bf32d"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -535,30 +494,7 @@
     "city": "Westerwald",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-westerwald",
     "twitter": null,
-    "event": {
-      "id": 4244,
-      "start": "2026-12-21T17:00:00.000000Z",
-      "title": "Einundzwanzig Westerwald Bitcoin Meetup",
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-westerwald/event/4244",
-      "location": null,
-      "osm_name": "MAXI Autohof Mogendorf",
-      "osm_type": "way",
-      "osm_id": 714118090,
-      "osm_address": "MAXI Autohof Mogendorf, 3, Im Reimersheck, Mogendorf, Wirges, Westerwaldkreis, Rheinland-Pfalz, 56424, Deutschland",
-      "description": "Bitcoin Meetup alle sind Willkommen",
-      "link": "https://t.me/BitcoinWesterWald",
-      "links": [
-        {
-          "url": "https://t.me/BitcoinWesterWald",
-          "label": "Einundzwanzig Westerwald Telegram"
-        }
-      ],
-      "attendees": 1,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "f1b2dee23e6415fec0523d0d459cc24768a69adf90a9e8f69fec2a89d72f72f6"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -1880,10 +1816,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koblenz",
     "twitter": "EinundzwanzigKo",
     "event": {
-      "id": 3601,
-      "start": "2026-12-21T17:00:00.000000Z",
+      "id": 3602,
+      "start": "2027-01-21T17:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koblenz/event/3601",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-koblenz/event/3602",
       "location": "Abwechselde Location",
       "osm_name": null,
       "osm_type": null,
@@ -1901,7 +1837,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "284b35cf71f051da7fe90f683779e8d357f7724d4b449482c0041f2ee463da43"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -2679,10 +2615,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-recklinghausen",
     "twitter": "EinundzwanzigRE",
     "event": {
-      "id": 3415,
-      "start": "2026-12-21T17:00:00.000000Z",
+      "id": 3416,
+      "start": "2027-01-18T17:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-recklinghausen/event/3415",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-recklinghausen/event/3416",
       "location": "Restaurant Nonna di Mia (Markt 3, 45657 Recklinghausen)",
       "osm_name": null,
       "osm_type": null,
@@ -2700,7 +2636,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "1d312deba3201b2d72cf8f8085c95752d3c695c03747990889b08c37b347f98f"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3406,28 +3342,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-wetterau",
     "twitter": "EinundzwanzigFB",
     "event": {
-      "id": 2733,
-      "start": "2026-12-21T17:30:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-wetterau/event/2733",
+      "id": 3937,
+      "start": "2027-01-25T17:30:00.000000Z",
+      "title": "Stammtisch der Bitcoin Community Wetterau",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-wetterau/event/3937",
       "location": "Musikbistro Friedberg",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Bismarckstraße 32, 61169 Friedberg (Hessen)",
+      "description": "Bereit für den nächsten Schritt auf Deiner Bitcoin-Reise?\n\nUnser regelmäßiger Bitcoin-Stammtisch trifft sich an jedem vierten Montag im Monat um 18:30 Uhr im Musikbistro (Bismarckstraße 32, Friedberg). Hier sind alle herzlich eingeladen – vom neugierigen Einsteiger bis zum erfahrenen Profi – um sich ganz zwanglos mit Gleichgesinnten auszutauschen.\n\nKomm einfach vorbei, ohne Anmeldung oder Formalitäten, und genießt einen entspannten Abend rund um das Thema Bitcoin! Kostenlos und unverbindlich, aber herzlich und persönlich.",
       "link": "https://bitcoin-entdecken.de",
       "links": [
         {
           "url": "https://bitcoin-entdecken.de",
-          "label": null
+          "label": "Bitcoin entdecken"
         }
       ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "0bb1188496e82049fb9fba2fb63e8cb5c6587c2591971cfc54816cabbf7d1d2a"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3954,30 +3890,7 @@
     "city": "Reutte",
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-ausserfern",
     "twitter": null,
-    "event": {
-      "id": 3014,
-      "start": "2026-12-21T19:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-ausserfern/event/3014",
-      "location": "Schmuri (Pianokeller Reutte)",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "unser monatliches MeetUp - ohne Anmeldung - einfach vorbeikommen :-)",
-      "link": "https://maps.app.goo.gl/1Ls1KWDRDVA2XggZ8",
-      "links": [
-        {
-          "url": "https://maps.app.goo.gl/1Ls1KWDRDVA2XggZ8",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "c3c33b7c945b8519d259161333903fdf1d22dc5fe4f50f0a0843255530674228"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -4879,7 +4792,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "761d5cdb697ee2e0e060d00c747b8063a700433663d303efac491298d78708ae"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4912,7 +4825,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "78a7b01de604eb4a2a97676cba9985bbf08bbd8445292297051ac0997d79e838"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -4943,25 +4856,7 @@
     "city": "Jihlava",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-jihlava",
     "twitter": null,
-    "event": {
-      "id": 4148,
-      "start": "2026-12-21T17:00:00.000000Z",
-      "title": "Jihlava - ₿EET UP",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-jihlava/event/4148",
-      "location": null,
-      "osm_name": "Jihlavský parlament na terasách",
-      "osm_type": "node",
-      "osm_id": 13970693389,
-      "osm_address": "Jihlavský parlament na terasách, Havlíčkova, Brtnické předměstí, Jihlava, okres Jihlava, Kraj Vysočina, 586 01, Česko",
-      "description": "Sraz oranžových Vysočíňanů. Vždy 21. v měsící, pokud konsenzus nebo Satoshi neurčí jinak (:",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "f2597ddec127763b616b8da19e9c06a557966bb7904cae5e963de15853d981b9"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5071,10 +4966,10 @@
     "twitter": null,
     "event": {
       "id": 4024,
-      "start": "2026-12-29T18:00:00.000000Z",
+      "start": "2026-12-29T17:00:00.000000Z",
       "title": "Pokec o svobodě",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4024",
-      "location": "místo upřesníme",
+      "location": "Tearoom Šamanka, Hálkova 1630/8, Nové Město, 120 00 Praha-Praha 2, Česko",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
@@ -5122,25 +5017,7 @@
     "city": "České Budějovice",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ceske-budejovice",
     "twitter": null,
-    "event": {
-      "id": 4103,
-      "start": "2026-12-21T17:00:00.000000Z",
-      "title": "České Budějovice - Setkání pro bitcoinery a především nováčky",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ceske-budejovice/event/4103",
-      "location": "Restaurace Masné krámy, Krajinská 13, České Budějovice",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Motto - přijďte s jakoukoli otázkou, protože žádná není špatná ani hloupá",
-      "link": null,
-      "links": [],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "82d56a32c20ab14ae470388219e7b1866c42eb0e9b9d56d3e7fd8b78c6c214a7"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5479,10 +5356,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama",
     "twitter": null,
     "event": {
-      "id": 3403,
-      "start": "2026-12-22T09:00:00.000000Z",
+      "id": 3404,
+      "start": "2026-12-29T09:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3403",
+      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3404",
       "location": "Boquete, Panama",
       "osm_name": null,
       "osm_type": null,
@@ -5500,7 +5377,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "626d20748c3d88b2f6a3da63411961480bd44b02d899d2622e46d04aced56a20"
+      "nostr_note": "d830fd0b3aaa4a95d2a0e448d91ca21f87a5516681165fda09316da0f9095330"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
