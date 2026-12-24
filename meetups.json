@@ -1138,10 +1138,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf",
     "twitter": null,
     "event": {
-      "id": 3755,
-      "start": "2026-12-23T18:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3755",
+      "id": 3756,
+      "start": "2027-01-27T18:00:00.000000Z",
+      "title": "",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-meetup-duesseldorf/event/3756",
       "location": "Monatlich wechselnd (Abstimmung in Telegramm)",
       "osm_name": null,
       "osm_type": null,
@@ -1159,7 +1159,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "313b94afa16726351d731f55e14df4ad7ef34bc4e5d62f07ee18353ba9b31aa1"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1528,7 +1528,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "03a72e42c776a248d720146efa6b728848de5699b17ac99bdd1720166954ed73"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4002,7 +4002,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "a83a6f58524b9fb0ce3d6799c4b7321c7894fbcee584ba53e5734cbed642dbe2"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5063,28 +5063,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 3796,
-      "start": "2026-12-23T18:30:00.000000Z",
-      "title": "Bitcoin Poker Therapy",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3796",
-      "location": "online hra (anywhere) - [iOs | Android | Windows]",
+      "id": 4248,
+      "start": "2026-12-29T17:00:00.000000Z",
+      "title": "Výroční turnaj 2026 - JEDNADVACET.org",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/4248",
+      "location": "on-line na platformě GG",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "středeční ₿itcoin Poker Therapy\n\n| Hra | Stůl | Blindy | Buy-in / odměna | Formát |\n|---|---|---|---|---|\n| NLH MTT | ⚔️ Colosseum | — | 7k5 + 2k5 SATS bounty | deep-stack, 7-max, turbo |\n| NLH Sit&Go | 🎪 Bootcamp | — | 5250 SATS, 21k pro vítěze | 4-players, hyper-turbo |\n| NLH CG | 🍼 babies | 25/50 | 2k–10k SATS | — |\n| NLH CG | 🛼 boys | 50/100 | 4k–20k SATS | — |\n| NLH CG | 🦈 sharks | 100/200 | 8k–40k SATS | — |\n| NLH CG | 🐋 whales | 250/500 | 20k–100k SATS | 6-max |\n| NLH CG | 🐉 dragons | 500/1000 | 40k–200k SATS | 6-max |\n\nNoví hráči vítáni, kapacita celkového počtu hráčů klubu je však limitována.",
+      "description": "Ideální turnaj pro nové hráče!\n\nNo Limit Texas Holdem\nBuy-in: 21k SATS\nStart-stack: 21k\nStructure: slow\nLVLs: 15min\nlate-reg: 4hod\nre-entry: neomezeně po dobu late-reg\nNa final table povolen deal.",
       "link": "https://www.uis.cz/qr/21hodlem-lobby",
       "links": [
         {
           "url": "https://www.uis.cz/qr/21hodlem-lobby",
-          "label": null
+          "label": "Lobby klubu"
         }
       ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "bfd7e0234b50818219d0285ae04701618677ff333ea22442394bed38a0120bf2"
+      "nostr_note": "45535ee4d41fb3b84df6e09e9f23400d2c172070a789dafdd0b3374698288581"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
