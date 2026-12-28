@@ -1855,7 +1855,7 @@
     "twitter": "einundzwanzigKN",
     "event": {
       "id": 3442,
-      "start": "2026-12-29T18:00:00.000000Z",
+      "start": "2026-12-30T17:00:00.000000Z",
       "title": null,
       "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-konstanz/event/3442",
       "location": "Wird in Telegram bekannt gegeben",
@@ -3613,10 +3613,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/rabbit-bitcoin-club-magdeburg",
     "twitter": "Rabbit_BTC_Club",
     "event": {
-      "id": 2254,
-      "start": "2026-12-28T17:00:00.000000Z",
+      "id": 2255,
+      "start": "2027-01-25T17:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/rabbit-bitcoin-club-magdeburg/event/2254",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/rabbit-bitcoin-club-magdeburg/event/2255",
       "location": "Magdeburg",
       "osm_name": null,
       "osm_type": null,
@@ -3634,7 +3634,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "7c072677db2db7738f5e4a3e0bce4d2287deff12b7f3fc306c47f46122da9d2d"
+      "nostr_note": "6260f6f2f5cde3dddc65deab3e2abac4e02f5eee3708e182551998249c3b5841"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -3695,7 +3695,30 @@
     "city": "Würzburg",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/wuerzburg",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4249,
+      "start": "2027-01-15T18:00:00.000000Z",
+      "title": null,
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/wuerzburg/event/4249",
+      "location": "Blauer Adler",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Offene Gesprächsrunde rund um das Thema Bitcoin",
+      "link": "https://maps.app.goo.gl/kVsoNHZ4weNGdhaV8?g_st=ac",
+      "links": [
+        {
+          "url": "https://maps.app.goo.gl/kVsoNHZ4weNGdhaV8?g_st=ac",
+          "label": null
+        }
+      ],
+      "attendees": 0,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -4809,23 +4832,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno",
     "twitter": null,
     "event": {
-      "id": 3738,
-      "start": "2026-12-28T17:00:00.000000Z",
-      "title": "Bitcoin Beer",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3738",
-      "location": null,
-      "osm_name": "Kafe Smečka",
-      "osm_type": "node",
-      "osm_id": 14449325128,
-      "osm_address": "Kafe Smečka, 645/6, Dvořákova, Brno-město, Brno-střed, Brno, okres Brno-město, Jihomoravský kraj, 602 00, Česko",
-      "description": "Pravidelný hospodský sraz - Bitcoin Beer / Dinner. Bez přednášek, jen sraz, poradna, ale hlavně tam, kde jde platit Bitcoinem..",
-      "link": null,
-      "links": [],
+      "id": 3996,
+      "start": "2027-01-06T18:00:00.000000Z",
+      "title": "Pokec o svobodě",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3996",
+      "location": "místo upřesníme",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Co je to Pokec?\nNeformální setkání lidí z libertariánské komunity.\n\nMůžete očekávat:\n\nNadšení do poznávání svobody\nLaskavé prostředí\nNemoderovaná diskuze\nNaslouchání\nOtevřenost\n\nDŮLEŽITÉ: Cílem diskuze není vyhrát (to je debata) ani se pohádat, ale porozumět tématu z různých úhlů pohledu, obohatit se a ideálně dojít k nějakému závěru nebo novému poznání.\n\nWeb: pokecosvobode.cz \n\nSignal skupiny (hlavní i městské): pokecosvobode.cz\n\nInstagram @pokecosvobode https://www.instagram.com/pokecosvobode\n\nFacebook https://www.facebook.com/share/1EQiyLeTgN/\n\n🧚🏻 Těšíme se na vás 💛🖤",
+      "link": "https://pokecosvobode.cz/",
+      "links": [
+        {
+          "url": "https://pokecosvobode.cz/",
+          "label": null
+        }
+      ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "78a7b01de604eb4a2a97676cba9985bbf08bbd8445292297051ac0997d79e838"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -4901,7 +4929,25 @@
     "city": "Ledeč nad Sázavou",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ledec-nad-sazavou",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4250,
+      "start": "2026-12-30T15:00:00.000000Z",
+      "title": "Finito a Linky",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ledec-nad-sazavou/event/4250",
+      "location": "Restaurace U Řeky",
+      "osm_name": null,
+      "osm_type": null,
+      "osm_id": null,
+      "osm_address": null,
+      "description": "Finito a Linky",
+      "link": null,
+      "links": [],
+      "attendees": null,
+      "might_attendees": null,
+      "nostr_attendees": null,
+      "nostr_might_attendees": null,
+      "nostr_note": "94c84cb1d68634e02354c3fc4e0625321134842c69bb4ad208f75c3974202f78"
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
