@@ -26,7 +26,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "9d6aee94d1698bc4e884261efb1e1a8509d94eb2d677a19a157a98b049020ddc"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -4794,10 +4794,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/einundzwanzig-prag",
     "twitter": null,
     "event": {
-      "id": 3639,
-      "start": "2026-12-28T18:00:00.000000Z",
+      "id": 3646,
+      "start": "2027-01-11T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/einundzwanzig-prag/event/3639",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/einundzwanzig-prag/event/3646",
       "location": "Bar No.7",
       "osm_name": null,
       "osm_type": null,
@@ -4815,7 +4815,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "761d5cdb697ee2e0e060d00c747b8063a700433663d303efac491298d78708ae"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -5401,30 +5401,7 @@
     "city": "Boquete",
     "portalUrl": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama",
     "twitter": null,
-    "event": {
-      "id": 3404,
-      "start": "2026-12-29T09:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama/event/3404",
-      "location": "Boquete, Panama",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Gringo Markt im Tap Out gegenüber der Feria. Am Bratwurststand von Tino. Beste Zeit zwischen 10h und 11:30h Ortszeit.",
-      "link": "https://t.me/einundzwanzigpanama",
-      "links": [
-        {
-          "url": "https://t.me/einundzwanzigpanama",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "d830fd0b3aaa4a95d2a0e448d91ca21f87a5516681165fda09316da0f9095330"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
