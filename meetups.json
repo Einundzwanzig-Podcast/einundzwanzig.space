@@ -1076,7 +1076,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "628abcda5ef174cf83f63a8b2664c0bac2a947e046377d7c9ec3e4ccc6e97c1e"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1871,7 +1871,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 2,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -5011,11 +5011,11 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha",
     "twitter": null,
     "event": {
-      "id": 4024,
-      "start": "2026-12-29T17:00:00.000000Z",
+      "id": 4094,
+      "start": "2027-01-12T18:00:00.000000Z",
       "title": "Pokec o svobodě",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4024",
-      "location": "Tearoom Šamanka, Hálkova 1630/8, Nové Město, 120 00 Praha-Praha 2, Česko",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-praha/event/4094",
+      "location": "místo upřesníme",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
@@ -5032,7 +5032,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": "5af22137f2ee0da8f21bb195fb0ac037765b63354e924650e02c87cff54c0bed"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -5109,28 +5109,28 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 4248,
-      "start": "2026-12-29T17:00:00.000000Z",
-      "title": "Výroční turnaj 2026 - JEDNADVACET.org",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/4248",
-      "location": "on-line na platformě GG",
+      "id": 3797,
+      "start": "2026-12-30T18:30:00.000000Z",
+      "title": "Bitcoin Poker Therapy",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3797",
+      "location": "online hra (anywhere) - [iOs | Android | Windows]",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Ideální turnaj pro nové hráče!\n\nNo Limit Texas Holdem\nBuy-in: 21k SATS\nStart-stack: 21k\nStructure: slow\nLVLs: 15min\nlate-reg: 4hod\nre-entry: neomezeně po dobu late-reg\nNa final table povolen deal.",
+      "description": "středeční ₿itcoin Poker Therapy\n\n| Hra | Stůl | Blindy | Buy-in / odměna | Formát |\n|---|---|---|---|---|\n| NLH MTT | ⚔️ Colosseum | — | 7k5 + 2k5 SATS bounty | deep-stack, 7-max, turbo |\n| NLH Sit&Go | 🎪 Bootcamp | — | 5250 SATS, 21k pro vítěze | 4-players, hyper-turbo |\n| NLH CG | 🍼 babies | 25/50 | 2k–10k SATS | — |\n| NLH CG | 🛼 boys | 50/100 | 4k–20k SATS | — |\n| NLH CG | 🦈 sharks | 100/200 | 8k–40k SATS | — |\n| NLH CG | 🐋 whales | 250/500 | 20k–100k SATS | 6-max |\n| NLH CG | 🐉 dragons | 500/1000 | 40k–200k SATS | 6-max |\n\nNoví hráči vítáni, kapacita celkového počtu hráčů klubu je však limitována.",
       "link": "https://www.uis.cz/qr/21hodlem-lobby",
       "links": [
         {
           "url": "https://www.uis.cz/qr/21hodlem-lobby",
-          "label": "Lobby klubu"
+          "label": null
         }
       ],
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "45535ee4d41fb3b84df6e09e9f23400d2c172070a789dafdd0b3374698288581"
+      "nostr_might_attendees": 1,
+      "nostr_note": "ecfca5558f363c1fc01fba862f2ef24fb3f0d2fb3488aead820b7ffb76f7774a"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
