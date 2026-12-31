@@ -283,7 +283,34 @@
     "city": "Dresden",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden",
     "twitter": null,
-    "event": null,
+    "event": {
+      "id": 4252,
+      "start": "2027-01-13T16:30:00.000000Z",
+      "title": "Bitcoin Stammtisch",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-dresden/event/4252",
+      "location": null,
+      "osm_name": "LaVie Coffee & Gourmet",
+      "osm_type": "node",
+      "osm_id": 1256677212,
+      "osm_address": "LaVie Coffee & Gourmet, 11, Wallstraße, Innere Altstadt, Altstadt, Dresden, Sachsen, 01067, Deutschland",
+      "description": "Erfahrungsaustausch rund und Bitcoin, Stammtisch und lokale Vernetzung für Bitcoiner in Dresden. Offen für alle – von neugierig bis fortgeschritten.",
+      "link": "https://bitcoin-dresden.de/",
+      "links": [
+        {
+          "url": "https://bitcoin-dresden.de/",
+          "label": "Website"
+        },
+        {
+          "url": "https://laviegourmet.de/",
+          "label": "Treffpunkt"
+        }
+      ],
+      "attendees": 1,
+      "might_attendees": 0,
+      "nostr_attendees": 0,
+      "nostr_might_attendees": 0,
+      "nostr_note": ""
+    },
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -835,7 +862,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -1507,10 +1534,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hannover",
     "twitter": null,
     "event": {
-      "id": 2930,
-      "start": "2026-12-30T18:00:00.000000Z",
+      "id": 2931,
+      "start": "2027-01-27T18:00:00.000000Z",
       "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hannover/event/2930",
+      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-hannover/event/2931",
       "location": "Haltenhoffstr. 50, 30167 Hannover",
       "osm_name": null,
       "osm_type": null,
@@ -1528,7 +1555,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "03a72e42c776a248d720146efa6b728848de5699b17ac99bdd1720166954ed73"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -1853,30 +1880,7 @@
     "city": "Konstanz",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-konstanz",
     "twitter": "einundzwanzigKN",
-    "event": {
-      "id": 3442,
-      "start": "2026-12-30T17:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/einundzwanzig-konstanz/event/3442",
-      "location": "Wird in Telegram bekannt gegeben",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Wegen den Feiertagen diesmal an einem Dienstag!\n\nWir treffen uns einmal im Monat und tauschen uns zu aktuellen Themen Rund um Bitcoin aus. Wir sind ein offenes Meetup, es ist jede Person willkommen! Egal, ob du noch völlig neu im Bitcoin-Space bist oder schon zu Satoshis Zeiten dabei warst, komm einfach vorbei!\nDas Meetup findet immer in der letzten Woche des Monats statt. Der Wochentag des Meetups wechselt monatlich von Do-Sa durch. Damit möchten wir möglichst vielen Personen die Chance geben, teilzunehmen.",
-      "link": "https://sites.google.com/view/21-meetup-kn/startseite",
-      "links": [
-        {
-          "url": "https://sites.google.com/view/21-meetup-kn/startseite",
-          "label": null
-        }
-      ],
-      "attendees": 2,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "cc99ab3374cf5ced28a9ad5f400b3aa66b53871f246c295dd26a85451415fac4"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-accent)"
     }
@@ -4004,28 +4008,32 @@
     "portalUrl": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz",
     "twitter": "Einundzwanzig_L",
     "event": {
-      "id": 4013,
-      "start": "2026-12-30T17:00:00.000000Z",
-      "title": "Der letzte Block – Ein Jahr geht. Die Blockchain bleibt.",
-      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz/event/4013",
-      "location": "Café Froschberg, Ziegeleistraße 81, 4020 Linz",
+      "id": 4205,
+      "start": "2027-01-22T17:00:00.000000Z",
+      "title": "Projekt Bitcoin-Heizung – Besichtigung in Linz-Pichling",
+      "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-linz/event/4205",
+      "location": "Treffpunkt bar21, Linz",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
       "osm_address": null,
-      "description": "Ein Jahr geht. Die Blockchain bleibt. Zum Jahresausklang treffen wir uns ein letztes Mal 2026, diesmal im Café Froschberg: zurückblicken auf ein Jahr voller Vorträge, Workshops und Stammtische – und gemeinsam auf das nächste anstoßen. Offen für alle.",
-      "link": "https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/",
+      "description": "Ölheizung raus, Bitcoin-Miner rein: In einem Mehrfamilienhaus in Linz-Pichling wird geheizt, während nebenbei Blöcke gesucht werden. Warm wird's trotzdem – sogar recht zuverlässig. Treffpunkt ist um 18:00 in der bar21. B-focused fährt mit kleinen Gruppen hin und erklärt die Anlage direkt vor Ort. Wer auf die nächste Fahrt wartet, macht es sich solange beim Stammtisch gemütlich. Anmeldung: Die Plätze pro Fahrt sind begrenzt, Anmeldung über unseren Telegram-Kanal.",
+      "link": "https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/",
       "links": [
         {
-          "url": "https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/",
-          "label": null
+          "url": "https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/",
+          "label": "Details"
+        },
+        {
+          "url": "https://t.me/+8E_USt63G9BjOWNk",
+          "label": "Anmeldung über Telegram"
         }
       ],
       "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": "a83a6f58524b9fb0ce3d6799c4b7321c7894fbcee584ba53e5734cbed642dbe2"
+      "nostr_note": ""
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4160,7 +4168,7 @@
     "event": {
       "id": 4126,
       "start": "2027-01-16T17:00:00.000000Z",
-      "title": "",
+      "title": null,
       "portalLink": "https://portal.einundzwanzig.space/at/meetup/einundzwanzig-schaerding/event/4126",
       "location": "Passau oder Schärding",
       "osm_name": null,
@@ -4170,7 +4178,7 @@
       "description": "65. Meetup der Passauer und Schärdinger Plebs - kommt in die Gruppe um den Ort zu erfahren. Wir wechseln immer zwischen den Gaststätten",
       "link": null,
       "links": [],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
@@ -4627,7 +4635,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "08fd9c4d5858f15143bb16c23f906c7f3bb0c31e14129373984345f6886a6451"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4853,7 +4861,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "7c282aa32d41805f61176d4b7baf343534cc9cdfb851ce455a94498a41c34be2"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -4929,25 +4937,7 @@
     "city": "Ledeč nad Sázavou",
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ledec-nad-sazavou",
     "twitter": null,
-    "event": {
-      "id": 4250,
-      "start": "2026-12-30T15:00:00.000000Z",
-      "title": "Finito a Linky",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-ledec-nad-sazavou/event/4250",
-      "location": "Restaurace U Řeky",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Finito a Linky",
-      "link": null,
-      "links": [],
-      "attendees": null,
-      "might_attendees": null,
-      "nostr_attendees": null,
-      "nostr_might_attendees": null,
-      "nostr_note": "94c84cb1d68634e02354c3fc4e0625321134842c69bb4ad208f75c3974202f78"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -5109,10 +5099,10 @@
     "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker",
     "twitter": "@HODLem_Poker",
     "event": {
-      "id": 3797,
-      "start": "2026-12-30T18:30:00.000000Z",
+      "id": 3798,
+      "start": "2027-01-06T18:30:00.000000Z",
       "title": "Bitcoin Poker Therapy",
-      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3797",
+      "portalLink": "https://portal.einundzwanzig.space/cz/meetup/21-hodlem-poker/event/3798",
       "location": "online hra (anywhere) - [iOs | Android | Windows]",
       "osm_name": null,
       "osm_type": null,
@@ -5129,8 +5119,8 @@
       "attendees": 0,
       "might_attendees": 0,
       "nostr_attendees": 0,
-      "nostr_might_attendees": 1,
-      "nostr_note": "ecfca5558f363c1fc01fba862f2ef24fb3f0d2fb3488aead820b7ffb76f7774a"
+      "nostr_might_attendees": 0,
+      "nostr_note": "fba827614b8fc3cef728f7eb4fafb8d1b7e0baa2aa92510b14049fe333c42eae"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
