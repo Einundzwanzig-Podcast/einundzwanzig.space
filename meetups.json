@@ -214,7 +214,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "355afd160cad42ee9dee75a7aa39e771830691061e178a70b2a361fcd40bc03f"
     },
     "style": {
       "fill": "var(--color-neutral-50)"
@@ -2183,7 +2183,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "3c9f1905a6bfc8ec459e5e7e833f62be3d06cfb1453180dd094ed9747e0b5205"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4777,6 +4777,21 @@
     }
   },
   {
+    "name": "ARTEX PROBE meetup i93575",
+    "latLng": [
+      49.195278,
+      16.608333
+    ],
+    "url": null,
+    "city": "Brno",
+    "portalUrl": "https://portal.einundzwanzig.space/cz/meetup/artex-probe-meetup-i93575",
+    "twitter": null,
+    "event": null,
+    "style": {
+      "fill": "var(--color-neutral-50)"
+    }
+  },
+  {
     "name": "Bitcoinerský oběd",
     "latLng": [
       50.087811,
@@ -5116,7 +5131,7 @@
           "label": null
         }
       ],
-      "attendees": 0,
+      "attendees": 1,
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
