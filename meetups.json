@@ -483,30 +483,7 @@
     "city": "Köln",
     "portalUrl": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln",
     "twitter": null,
-    "event": {
-      "id": 3586,
-      "start": "2027-01-02T09:00:00.000000Z",
-      "title": null,
-      "portalLink": "https://portal.einundzwanzig.space/de/meetup/bitcoin-walk-koeln/event/3586",
-      "location": "Clarenbachstr 2, 50931 Lindenthal",
-      "osm_name": null,
-      "osm_type": null,
-      "osm_id": null,
-      "osm_address": null,
-      "description": "Der Bitcoin Walk Köln ist ein kostenloser, 14-tägiger Samstagsspaziergang in Köln-Lindenthal. Meist treffen sich etwa 5 bis 15 Bitcoin-Interessierte am Clarenbach-Kanal, um sich in entspannter Atmosphäre zu bewegen, kennenzulernen und über Bitcoin auszutauschen. Einsteiger sind ausdrücklich willkommen.\nbitcoinwalk.org",
-      "link": "https://t.me/+wh9ljtBWdyAwYjhi",
-      "links": [
-        {
-          "url": "https://t.me/+wh9ljtBWdyAwYjhi",
-          "label": null
-        }
-      ],
-      "attendees": 0,
-      "might_attendees": 0,
-      "nostr_attendees": 0,
-      "nostr_might_attendees": 0,
-      "nostr_note": "12bcc39928cbc0b9e6f922dee8c2e6bbcdc50c128f4359875c26ae45d037f5d5"
-    },
+    "event": null,
     "style": {
       "fill": "var(--color-neutral-50)"
     }
@@ -2429,7 +2406,7 @@
       "might_attendees": null,
       "nostr_attendees": null,
       "nostr_might_attendees": null,
-      "nostr_note": ""
+      "nostr_note": "b7d0bc3691b52ecd40827940aee60d511b980b224b8f4a7d9604335cf9753ec7"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -3176,7 +3153,7 @@
       "might_attendees": 0,
       "nostr_attendees": 0,
       "nostr_might_attendees": 0,
-      "nostr_note": ""
+      "nostr_note": "eb2897718a3ce4fe9e8bd452e3839c731dfb616a31fbb215551eaa3581f60e06"
     },
     "style": {
       "fill": "var(--color-accent)"
@@ -4859,7 +4836,7 @@
       "start": "2027-01-06T18:00:00.000000Z",
       "title": "Pokec o svobodě",
       "portalLink": "https://portal.einundzwanzig.space/cz/meetup/jednadvacet-brno/event/3996",
-      "location": "místo upřesníme",
+      "location": "\"Happy\" Tea House, Kobližná 27/5, 602 00 Brno-střed-Brno-město, Česko",
       "osm_name": null,
       "osm_type": null,
       "osm_id": null,
